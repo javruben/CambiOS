@@ -1,0 +1,10 @@
+21:26:24Z START cpus=26-27 want 248d7a9e4d2e
+21:26:33Z sysroot missing[] QEMU emulator version 11.1.4 | xorriso 1.5.8.pl02 : RockRidge
+21:26:33Z tree HEAD 248d7a9e4d2e8b835e844fa9671aba1523cfb73e tree 54af198350038f9e7e429e2e92492e9fe11ed45e
+21:27:27Z toolchain rc=0 nightly-2026-02-07-x86_64-unknown-linux-gnu (overridden by '/home/m5090/m5090-scratch/netcore-248/wo
+21:28:17Z iso 248d7a9e4d2e rc=0 ready=1 iso b346aed15c46 disk 3b6a07d0d404
+21:28:17Z boots iso b346aed15c46 rec f9914adadcf1
+21:30:17Z A-smp2 smp=2 cpu=host 120s rc=2 VERDICT FAIL window=120s ran=120.1s lines=346 last_line@4.1s missing=2 fails=1 | COMPOSITOR\]@3.9s | FAIL 4.1s EXCEPTION: DOUBLE FAULT in ring 0 (vector 8, error code 0x0) | MISSING boot wave settled: [0-9]+ ready, 0 spawn-failed, 0 dep-failed; policy queries submitted [1-9][0-9] |  | load5 15.86
+21:32:17Z B-smp1 smp=1 cpu=host 120s rc=2 VERDICT EARLY-EXIT window=120s ran=5.2s lines=341 last_line@4.1s missing=2 fails=0 | COMPOSITOR\]@4.1s | MISSING boot wave settled: [0-9]+ ready, 0 spawn-failed, 0 dep-failed; policy queries submitted [1-9][0-9]* answered [1-9][0-9]* expired 0 |  | load5 18.56
+21:32:21Z disk used 2,9G
+21:32:21Z END

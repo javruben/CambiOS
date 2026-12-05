@@ -1,0 +1,1 @@
+VERDICT EARLY-EXIT window=120s ran=5.2s lines=341 last_line@4.1s missing=2 fails=0 | COMPOSITOR\]@4.1s | MISSING boot wave settled: [0-9]+ ready, 0 spawn-failed, 0 dep-failed; policy queries submitted [1-9][0-9]* answered [1-9][0-9]* expired 0
