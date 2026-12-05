@@ -1,0 +1,342 @@
+   0.680 
+   0.681 Limine 8.7.0 (x86-64, BIOS)
+   0.681 
+   0.681 
+   0.681 
+   0.682                               CambiOS Microkernel 
+   0.683     ARROWS Select    ENTER Boot    E EditB Blank Entry
+   0.683 
+   1.656 Booting automatically in 1, press any key to stop the countdown...limine: Loading executable `boot():/boot/cambios_microkernel`...
+   2.406 limine: Loading module `boot():/boot/manifest.bin`...
+   2.416 limine: Loading module `boot():/boot/init.elf`...
+   2.425 limine: Loading module `boot():/boot/policy-service.elf`...
+   2.432 limine: Loading module `boot():/boot/key-store-service.elf`...
+   2.440 limine: Loading module `boot():/boot/fs-service.elf`...
+   2.447 limine: Loading module `boot():/boot/virtio-blk.elf`...
+   2.454 limine: Loading module `boot():/boot/nvme.elf`...
+   2.461 limine: Loading module `boot():/boot/fde-mount.elf`...
+   2.468 limine: Loading module `boot():/boot/virtio-net.elf`...
+   2.475 limine: Loading module `boot():/boot/udp-stack.elf`...
+   2.482 limine: Loading module `boot():/boot/scanout-virtio-gpu.elf`...
+   2.489 limine: Loading module `boot():/boot/scanout-limine.elf`...
+   2.496 limine: Loading module `boot():/boot/compositor.elf`...
+   2.504 limine: Loading module `boot():/boot/virtio-input.elf`...
+   2.512 limine: Loading module `boot():/boot/usb-host.elf`...
+   2.523 limine: Loading module `boot():/boot/ccid.elf`...
+   2.530 limine: Loading module `boot():/boot/terminal-window.elf`...
+   2.542 limine: Loading module `boot():/boot/ping.elf`...
+   2.550 limine: Loading module `boot():/boot/sprouty.elf`...
+   2.557 limine: Loading module `boot():/boot/tree.elf`...
+   2.566 limine: Loading module `boot():/boot/worm.elf`...
+   2.573 limine: Loading module `boot():/boot/hello-window.elf`...
+   2.583 limine: Loading module `boot():/boot/faultme.elf`...
+   2.590 limine: Loading module `boot():/boot/regression-probe.elf`...
+   2.597 limine: Loading module `boot():/boot/regress-victim.elf`...
+   2.604 limine: Loading module `boot():/boot/audit-tail.elf`...
+   2.611 limine: Loading module `boot():/boot/shell.elf`...
+   2.630 === CambiOS Microkernel [v0.3.0] ===
+   2.630 Booted via Limine
+   2.630 
+   2.630 HHDM offset: 0xffff800000000000
+   2.630 Memory map: 49 entries
+   2.632   [ 0] 0x00000000001000 - 0x00000000054000 len=0x53000 (Bootloader)
+   2.632   [ 1] 0x00000000054000 - 0x0000000009f000 len=0x4b000 (Usable)
+   2.634   [ 2] 0x0000000009fc00 - 0x000000000a0000 len=0x400 (Reserved)
+   2.634   [ 3] 0x000000000f0000 - 0x00000000100000 len=0x10000 (Reserved)
+   2.634   [ 4] 0x00000000100000 - 0x000000bf53f000 len=0xbf43f000 (Usable)
+   2.635   [ 5] 0x000000bf53f000 - 0x000000bf584000 len=0x45000 (Bootloader)
+   2.635   [ 6] 0x000000bf584000 - 0x000000bf5c3000 len=0x3f000 (Usable)
+   2.636   [ 7] 0x000000bf5c3000 - 0x000000bf604000 len=0x41000 (Bootloader)
+   2.637   [ 8] 0x000000bf604000 - 0x000000bf605000 len=0x1000 (Usable)
+   2.638   [ 9] 0x000000bf605000 - 0x000000bf606000 len=0x1000 (Bootloader)
+   2.639   [10] 0x000000bf606000 - 0x000000bf607000 len=0x1000 (Usable)
+   2.639   [11] 0x000000bf607000 - 0x000000bf6ad000 len=0xa6000 (Bootloader)
+   2.640   [12] 0x000000bf6ad000 - 0x000000bfc3c000 len=0x58f000 (Executable)
+   2.642   [13] 0x000000bfc3c000 - 0x000000bff1f000 len=0x2e3000 (Bootloader)
+   2.642   [14] 0x000000bff1f000 - 0x000000bff32000 len=0x13000 (Usable)
+   2.643   [15] 0x000000bff32000 - 0x000000bffdc000 len=0xaa000 (Bootloader)
+   2.643   [16] 0x000000bffdc000 - 0x000000c0000000 len=0x24000 (Reserved)
+   2.644   [17] 0x000000fe000000 - 0x000000fe300000 len=0x300000 (Framebuffer)
+   2.645   [18] 0x000000feffc000 - 0x000000ff000000 len=0x4000 (Reserved)
+   2.645   [19] 0x000000fffc0000 - 0x00000100000000 len=0x40000 (Reserved)
+   2.646   [20] 0x00000100000000 - 0x0000013fee8000 len=0x3fee8000 (Usable)
+   2.647   [21] 0x0000013fee8000 - 0x0000013fef9000 len=0x11000 (Executable)
+   2.648   [22] 0x0000013fef9000 - 0x0000013ff00000 len=0x7000 (Executable)
+   2.649   [23] 0x0000013ff00000 - 0x0000013ff08000 len=0x8000 (Executable)
+   2.649   [24] 0x0000013ff08000 - 0x0000013ff12000 len=0xa000 (Executable)
+   2.650   [25] 0x0000013ff12000 - 0x0000013ff15000 len=0x3000 (Executable)
+   2.650   [26] 0x0000013ff15000 - 0x0000013ff1f000 len=0xa000 (Executable)
+   2.652   [27] 0x0000013ff1f000 - 0x0000013ff29000 len=0xa000 (Executable)
+   2.652   [28] 0x0000013ff29000 - 0x0000013ff33000 len=0xa000 (Executable)
+   2.653   [29] 0x0000013ff33000 - 0x0000013ff3f000 len=0xc000 (Executable)
+   2.653   [30] 0x0000013ff3f000 - 0x0000013ff4a000 len=0xb000 (Executable)
+   2.654   [31] 0x0000013ff4a000 - 0x0000013ff67000 len=0x1d000 (Executable)
+   2.656   [32] 0x0000013ff67000 - 0x0000013ff6c000 len=0x5000 (Executable)
+   2.656   [33] 0x0000013ff6c000 - 0x0000013ff7a000 len=0xe000 (Executable)
+   2.658   [34] 0x0000013ff7a000 - 0x0000013ff80000 len=0x6000 (Executable)
+   2.658   [35] 0x0000013ff80000 - 0x0000013ff8c000 len=0xc000 (Executable)
+   2.659   [36] 0x0000013ff8c000 - 0x0000013ff95000 len=0x9000 (Executable)
+   2.659   [37] 0x0000013ff95000 - 0x0000013ff9f000 len=0xa000 (Executable)
+   2.660   [38] 0x0000013ff9f000 - 0x0000013ffa9000 len=0xa000 (Executable)
+   2.661   [39] 0x0000013ffa9000 - 0x0000013ffb3000 len=0xa000 (Executable)
+   2.662   [40] 0x0000013ffb3000 - 0x0000013ffbd000 len=0xa000 (Executable)
+   2.662   [41] 0x0000013ffbd000 - 0x0000013ffc7000 len=0xa000 (Executable)
+   2.663   [42] 0x0000013ffc7000 - 0x0000013ffd1000 len=0xa000 (Executable)
+   2.664   [43] 0x0000013ffd1000 - 0x0000013ffdb000 len=0xa000 (Executable)
+   2.665   [44] 0x0000013ffdb000 - 0x0000013ffe8000 len=0xd000 (Executable)
+   2.665   [45] 0x0000013ffe8000 - 0x0000013fff2000 len=0xa000 (Executable)
+   2.666   [46] 0x0000013fff2000 - 0x0000013fffd000 len=0xb000 (Executable)
+   2.667   [47] 0x0000013fffd000 - 0x00000140000000 len=0x3000 (Executable)
+   2.669   [48] 0x0000fd00000000 - 0x00010000000000 len=0x300000000 (Reserved)
+   2.669 Framebuffers: 1 display(s)
+   2.669   [0] 1024x768 @ 0xfe000000 pitch=4096 bpp=32 format=R8<<16 G8<<8 B8<<0
+   2.670 [fbcon] console on framebuffer 0: 64x48 cells (+173 Mcycles since kmain)
+   2.670 
+   2.672 ✓ Kernel heap: 4096 KB at virt 0xffff800000200000 (phys 0x200000, region 3132668 KB)
+   2.673 ✓ Frame allocator: 1044347 free frames (4079 MB of 5118 MB tracked)
+   3.038 ✓ Kernel object tables: 9721 slots × (12376 + 568) bytes = 122884 KiB, tier=tier3, binding=unconstrained, phys=0x600000
+   3.039 ✓ Audit: initialized (16 pages, 1023 event slots, ring phys=0x100000)
+   3.040 ✓ Tombstone page allocated at phys 0x110000
+   3.042 ✓ GDT loaded (kernel CS=0x8, SS=0x10)
+   3.042 ✓ CR0/CR4 owned (SMEP true, SMAP true, UMIP true; x87/SSE off, rdtsc ring 0 only)
+   3.042 ✓ IDT loaded
+   3.042 ✓ SYSCALL/SYSRET configured
+   3.042   ✓ Process 0 (gen 0) heap at 0x7e01000
+   3.057   ✓ Process 1 (gen 0) heap at 0x8201000
+   3.137   ✓ Process 2 (gen 0) heap at 0x8601000
+   3.137 ✓ Process table initialized
+   3.138 ✓ IPC manager ready [interceptor active, per-endpoint sharding enabled]
+   3.139   ✓ Capability manager initialized with 3 processes
+   3.140 ✓ Bootstrap identity bound (hardware-backed public key)
+   3.140   Principal: 86763cb0b855cd6c… (AID prefix: f681)
+   3.142 ✓ Object store initialized (RAM, disk upgrade deferred to first use)
+   3.143 Registering 27 boot module(s)...
+   3.143   ✓ Boot manifest transcribed: 21 spawn row(s), 23 reserved endpoint(s)
+   3.144   ✓ Registered init (created after the module loop)
+   3.144   Module 0: manifest.bin (11439 bytes at 0xffff80013fffd000)
+   3.145     ✓ (pass 1)
+   3.146   Module 1: init (43432 bytes at 0xffff80013fff2000)
+   3.146     ✓ (pass 1)
+   3.146   Module 2: policy-service (39296 bytes at 0xffff80013ffe8000)
+   3.147     ✓ Registered (spawned per manifest)
+   3.147   Module 3: key-store-service (51640 bytes at 0xffff80013ffdb000)
+   3.148     ✓ Registered (spawned per manifest)
+   3.150   Module 4: fs-service (36952 bytes at 0xffff80013ffd1000)
+   3.150     ✓ Registered (spawned per manifest)
+   3.151   Module 5: virtio-blk (38136 bytes at 0xffff80013ffc7000)
+   3.151     ✓ Registered (spawned per manifest)
+   3.151   Module 6: nvme (39480 bytes at 0xffff80013ffbd000)
+   3.151     ✓ Registered (spawned per manifest)
+   3.152   Module 7: fde-mount (36896 bytes at 0xffff80013ffb3000)
+   3.153     ✓ Registered (spawned per manifest)
+   3.154   Module 8: virtio-net (37496 bytes at 0xffff80013ffa9000)
+   3.154     ✓ Registered (spawned per manifest)
+   3.155   Module 9: udp-stack (37952 bytes at 0xffff80013ff9f000)
+   3.157     ✓ Registered (spawned per manifest)
+   3.157   Module 10: scanout-virtio-gpu (37448 bytes at 0xffff80013ff95000)
+   3.157     ✓ Registered (spawned per manifest)
+   3.158   Module 11: scanout-limine (32784 bytes at 0xffff80013ff8c000)
+   3.158     ✓ Registered (spawned per manifest)
+   3.159   Module 12: compositor (46928 bytes at 0xffff80013ff80000)
+   3.159     ✓ Registered (spawned per manifest)
+   3.161   Module 13: virtio-input (20728 bytes at 0xffff80013ff7a000)
+   3.161     ✓ Registered (spawned per manifest)
+   3.163   Module 14: usb-host (56592 bytes at 0xffff80013ff6c000)
+   3.163     ✓ Registered (spawned per manifest)
+   3.163   Module 15: ccid (17000 bytes at 0xffff80013ff67000)
+   3.165     ✓ Registered (spawned per manifest)
+   3.165   Module 16: terminal-window (115448 bytes at 0xffff80013ff4a000)
+   3.165     ✓ Registered (spawned per manifest)
+   3.165   Module 17: ping (42592 bytes at 0xffff80013ff3f000)
+   3.166     ✓ Registered (spawned per manifest)
+   3.166   Module 18: sprouty (47904 bytes at 0xffff80013ff33000)
+   3.168     ✓ Registered (spawned per manifest)
+   3.168   Module 19: tree (39848 bytes at 0xffff80013ff29000)
+   3.168     ✓ Registered (spawned per manifest)
+   3.170   Module 20: worm (38576 bytes at 0xffff80013ff1f000)
+   3.170     ✓ Registered (spawned per manifest)
+   3.170   Module 21: hello-window (38384 bytes at 0xffff80013ff15000)
+   3.171     ✓ Registered (spawned per manifest)
+   3.172   Module 22: faultme (9136 bytes at 0xffff80013ff12000)
+   3.172     ✓ Registered (spawned per manifest)
+   3.174   Module 23: regression-probe (38056 bytes at 0xffff80013ff08000)
+   3.174     ✓ Registered (spawned per manifest)
+   3.174   Module 24: regress-victim (30368 bytes at 0xffff80013ff00000)
+   3.175     ✓ Registered (spawned per manifest)
+   3.175   Module 25: audit-tail (27688 bytes at 0xffff80013fef9000)
+   3.176     ✓ Registered (spawned per manifest)
+   3.176   Module 26: shell (68680 bytes at 0xffff80013fee8000)
+   3.177     ✓ Registered (spawned per manifest)
+   3.178 ✓ 25 module(s) registered; nothing auto-started — init spawns per manifest
+   3.273 ✓ init created as PID 1: task 1 process 3 (endpoint 1, manifest at 0x1000000)
+   3.273 ✓ Task scheduler initialized
+   3.273 ✓ IPC subsystem ready
+   3.274 ✓ Capability manager ready
+   3.274 
+   3.274 Scheduler: 2 tasks, current: Some(TaskId(0))
+   3.275 [boot] +2771 Mcycles since kmain
+   3.275 
+   3.275 Starting scheduler event loop...
+   3.275 
+   3.276 Initializing hardware interrupts...
+   3.276   0x9f000..0xa0000 Reserved (1 pages, uncacheable)
+   3.276   0xf0000..0x100000 Reserved (16 pages, uncacheable)
+   3.279   0xbffdc000..0xc0000000 Reserved (36 pages, uncacheable)
+   3.279   0xfeffc000..0xff000000 Reserved (4 pages, uncacheable)
+   3.279   0xfffc0000..0x100000000 Reserved (64 pages, uncacheable)
+   3.280 ✓ ACPI regions mapped into HHDM (121 pages)
+   3.358 ✓ PCI: 8 device(s) discovered
+   3.358   PCI 00:00.0 — 8086:1237 class 06:00
+   3.358   PCI 00:01.0 — 8086:7000 class 06:01
+   3.359   PCI 00:01.1 — 8086:7010 class 01:01
+   3.359     BAR4: 0xc0a0 size=16 I/O
+   3.359   PCI 00:01.3 — 8086:7113 class 06:80
+   3.360   PCI 00:02.0 — 1af4:1050 class 03:00
+   3.361     BAR0: 0xfe000000 size=8388608 MMIO
+   3.361     BAR2: 0xe0000000000 size=16384 MMIO
+   3.362     BAR4: 0xfebd4000 size=4096 MMIO
+   3.366   PCI 00:03.0 — 1af4:1000 class 02:00
+   3.366     BAR0: 0xc080 size=32 I/O
+   3.366     BAR4: 0xe0000004000 size=16384 MMIO
+   3.366   PCI 00:04.0 — 1af4:1001 class 01:00
+   3.367     BAR0: 0xc000 size=128 I/O
+   3.367     BAR1: 0xfebd5000 size=4096 MMIO
+   3.367     BAR4: 0xe0000008000 size=16384 MMIO
+   3.367   PCI 00:05.0 — 1b36:000d class 0c:03
+   3.368     BAR0: 0xfebd0000 size=16384 MMIO
+   3.368 
+   3.369   PIC disabled (remapped to 0xF0, masked)
+   3.369   IA32_APIC_BASE = 0xfee00900
+   3.371   APIC MMIO Mapped: phys=0xfee00000 virt=0xffff8000fee00000 (uncacheable)
+   3.371   Enabling APIC via SIVR...
+   3.371   APIC enabled: phys=0xfee00000 virt=0xffff8000fee00000 id=0
+   3.371   Per-CPU data initialized (BSP, APIC ID=0)
+   3.372   Parsing ACPI tables (RSDP @ 0xf64b0)...
+   3.373   MADT: 1 I/O APIC(s), 5 override(s), LAPIC @ 0xfee00000
+   3.373   I/O APIC MMIO Mapped: phys=0xfec00000
+   3.374   I/O APIC: id=0 phys=0xfec00000 virt=0xffff8000fec00000 pins=24
+   3.375   ✓ I/O APIC initialized
+   3.375   Device vectors 33-56 dispatch to the device IRQ handler
+   3.376   Emergency stacks: 3 x 8 KiB (NMI, double fault, machine check)
+   3.377   IRQ 1: keyboard → GSI 1 → vector 34 (dest=CPU 0)
+   3.379   IRQ 3: COM2 → GSI 3 → vector 36 (dest=CPU 0)
+   3.379   IRQ 4: COM1/serial → GSI 4 → vector 37 (dest=CPU 0)
+   3.380   IRQ 12: PS/2 mouse → GSI 12 → vector 45 (dest=CPU 0)
+   3.380   IRQ 14: primary IDE → GSI 14 → vector 47 (dest=CPU 0)
+   3.380   IRQ 15: secondary IDE → GSI 15 → vector 48 (dest=CPU 0)
+   3.381   ✓ Device IRQs routed via I/O APIC
+   3.381   Calibrating APIC timer against the PIT (~10 ms window)...
+   3.447   APIC timer: 100Hz (bus=405MHz, count=4059238, div=16)
+   3.448   ✓ Interrupts enabled (APIC timer + device IRQs)
+   3.448 ✓ APIC-driven scheduling active
+   3.450 PAT (BSP) = 0x0000010500070106; APs inherit it
+   3.450 Starting application processors...
+   3.450   Waking 1 AP(s) (total CPUs: 2)...
+   3.451 [boot] APs online at +3525 Mcycles since kmain
+   3.451   ✓ 1/1 AP(s) online (total CPUs: 2)
+   3.512 [init] CambiOS init starting
+   3.512 [init] manifest parsed; supervising boot wave
+   3.513 [init] spawning policy-service
+   3.546   [Spawn] policy service identified; enforcement starts at its registration
+   3.548   [Policy] policy service listening on endpoint 22; enforcement enabled
+   3.548   [Spawn] 'policy-service' → task 2 process 4 (parent=task 1, cpu 1)
+   3.548 [POLICY] ready on endpoint 22; 22 syscall profiles from the manifest
+   3.549 [init]   policy-service ready after 1 ticks
+   3.549 [init] spawning key-store-service
+   3.561   [Spawn] 'key-store-service' → task 3 process 5 (parent=task 1, cpu 1)
+   3.561 [KS] vault initialized (no operator key; caller entries only)
+   3.562 [KS] ready on endpoint 17
+   3.563 [init]   key-store-service ready after 0 ticks
+   3.563 [init] spawning fs-service
+   3.606   [Spawn] 'fs-service' → task 4 process 6 (parent=task 1, cpu 0)
+   3.607 [FS] ready on endpoint 16
+   3.608 [FS] seeded demo objects
+   3.609 [init]   fs-service ready after 2 ticks
+   3.609 [init] spawning virtio-blk
+   3.618   [Spawn] 'virtio-blk' → task 5 process 7 (parent=task 1, cpu 1)
+   3.619 [BLK] capacity (sectors): 0x0000000000020000
+   3.619 [BLK] capacity (4 KiB blocks): 0x0000000000004000
+   3.620 [BLK] self-test: read LBA 0 FAILED, status=n/a
+   3.621 [BLK] self-test: flush FAILED
+   3.621 [BLK] ready on endpoint 24 (virtio-blk)
+   3.622 [BLK] ready on endpoint 26 (virtio-blk / kernel)
+   3.623 [init]   virtio-blk ready after 0 ticks
+   3.624 [init] spawning fde-mount
+   3.631   [Spawn] 'fde-mount' → task 6 process 8 (parent=task 1, cpu 0)
+   3.632 [init]   fde-mount ready after 0 ticks
+   3.632 [init] spawning virtio-net
+   3.634   [Spawn] 'virtio-net' → task 7 process 9 (parent=task 1, cpu 1)
+   3.634 [FDE-MOUNT] starting on endpoint 32
+   3.635 [FDE-MOUNT] no PIV backend (degraded mode); skipping FDE unlock
+   3.635 [NET] ready on endpoint 20 (virtio-net)
+   3.643   [Exit] pid=8 task=6 code=0 (reclaimed 64 cap(s), 0 chan(s), 0 cluster(s), heap+vma+pt)
+   3.643 [init]   virtio-net ready after 1 ticks
+   3.644 [init] spawning udp-stack
+   3.645   [Spawn] 'udp-stack' → task 8 process 8 (parent=task 1, cpu 0)
+   3.647 [UDP] ERROR: ARP resolution failed for gateway
+   3.647 [UDP] ready on endpoint 21
+   3.647 [init]   udp-stack ready after 1 ticks
+   3.647 [init] spawning scanout-virtio-gpu
+   3.666   [Spawn] 'scanout-virtio-gpu' → task 6 process 10 (parent=task 1, cpu 1)
+   3.667 [SCANOUT-VGPU] starting (Phase Scanout-4.b)
+   3.668 [SCANOUT-VGPU] found device index=4
+   3.668 [SCANOUT-VGPU] mapping BAR 2
+   3.669 [SCANOUT-VGPU] scanout 0: 1280x800
+   3.669 [SCANOUT-VGPU] registered endpoint 27
+   3.671 [init]   scanout-virtio-gpu ready after 0 ticks
+   3.671 [init] spawning compositor
+   3.672   [Spawn] 'compositor' → task 9 process 11 (parent=task 1, cpu 0)
+   3.673 [COMPOSITOR] Phase Scanout-2 (ADR-014)
+   3.674 [COMPOSITOR] registered endpoint 28
+   3.674 [COMPOSITOR] registered endpoint 30 (input)
+   3.675 [COMPOSITOR] cluster_create returned negative rc
+   3.676 [COMPOSITOR] cluster_create failed; continuing without cluster
+   3.676 [COMPOSITOR] sent RegisterCompositor
+   3.682 [SCANOUT-VGPU] backing pages=1000
+   3.684 [SCANOUT-VGPU] virtio-gpu resource bound to scanout 0
+   3.684 [COMPOSITOR] received WelcomeCompositor
+   3.685 [COMPOSITOR] paired with scanout-driver; headless until a display connects
+   3.694   [ChannelCreate] pid=10 id=0 pages=1000 role=Consumer → vaddr=0x103f7000
+   3.695 [SCANOUT-VGPU] scanout channel id=0x0000000000000000
+   3.696 [SCANOUT-VGPU] DisplayConnected sent
+   3.696 [init]   compositor ready after 0 ticks
+   3.696 [init] spawning virtio-input
+   3.701   [Spawn] 'virtio-input' → task 10 process 12 (parent=task 1, cpu 0)
+   3.701   [ChannelAttach] pid=11 channel=0 → vaddr=0x10000000
+   3.702 [COMPOSITOR] display connected: 1280x800; scanout bound
+   3.702 [VIRTIO-INPUT] starting (ADR-012 Input-1)
+   3.703 [VIRTIO-INPUT] no supported devices; entering idle
+   3.703 [init]   virtio-input ready after 0 ticks
+   3.704 [init] spawning terminal-window
+   3.710 [POLICY] deny: unknown principal (pid 13) asked for print
+   3.712   [Spawn] 'terminal-window' → task 11 process 13 (parent=task 1, cpu 1)
+   3.721   [ChannelCreate] pid=11 id=1 pages=768 role=Consumer → vaddr=0x103e8000
+   3.721 [COMPOSITOR] window created
+   3.722   [ChannelAttach] pid=13 channel=1 → vaddr=0x10000000
+   3.726 [COMPOSITOR] composited client frame
+   3.726 [init]   terminal-window ready after 2 ticks
+   3.726 [init] spawning usb-host
+   3.730   [Spawn] 'usb-host' → task 12 process 14 (parent=task 1, cpu 0)
+   3.730 [COMPOSITOR] composited client frame
+   3.731 [USB-HOST] xhci detected
+   3.731 [USB-HOST]   MMIO paddr = 0x00000000febd0000
+   3.732 [USB-HOST]   MMIO size  = 0x0000000000004000
+   3.733 [USB-HOST]   MMIO vaddr = 0x0000000010000000
+   3.733 [USB-HOST]   HCIVERSION = 256
+   3.734 [USB-HOST]   CapLength  = 64
+   3.734 [USB-HOST]   MaxSlots   = 64
+   3.735 [USB-HOST]   MaxIntrs   = 16
+   3.735 [USB-HOST]   MaxPorts   = 8
+   3.735 [USB-HOST]   MaxScrPads = 0
+   3.736 [USB-HOST]   AC64       = 1
+   3.736 [USB-HOST]   DBOFF      = 0x0000000000002000
+   3.737 [USB-HOST]   RTSOFF     = 0x0000000000001000
+   3.737 [USB-HOST] BIOS handoff: no legacy-support capability
+   3.739 [USB-HOST] controller bring-up OK
+   3.739 [USB-HOST]   scratchpad pages = 0
+   3.740 [USB-HOST]   DCBAA paddr      = 0x000000000c576000
+   3.740 [USB-HOST]   command ring     = 0x000000000c577000
+   3.740 [USB-HOST]   event ring       = 0x000000000c578000
+   3.741 [USB-HOST]   ERST paddr       = 0x000000000c579000
+   3.742 [USB-HOST]   USBSTS post-RUN  = 0x0000000000000000
+   3.743 [USB-HOST] settling ports (connect debounce)

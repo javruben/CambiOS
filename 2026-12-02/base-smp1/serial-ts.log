@@ -1,0 +1,2033 @@
+   0.781 
+   0.784 Limine 8.7.0 (x86-64, BIOS)
+   0.784 
+   0.784 
+   0.784 
+   0.784                               CambiOS Microkernel 
+   0.784     ARROWS Select    ENTER Boot    E EditB Blank Entry
+   0.784 
+   1.747 Booting automatically in 1, press any key to stop the countdown...limine: Loading executable `boot():/boot/cambios_microkernel`...
+   1.903 limine: Loading module `boot():/boot/manifest.bin`...
+   1.911 limine: Loading module `boot():/boot/init.elf`...
+   1.921 limine: Loading module `boot():/boot/policy-service.elf`...
+   1.931 limine: Loading module `boot():/boot/key-store-service.elf`...
+   1.940 limine: Loading module `boot():/boot/fs-service.elf`...
+   1.949 limine: Loading module `boot():/boot/virtio-blk.elf`...
+   1.958 limine: Loading module `boot():/boot/nvme.elf`...
+   1.972 limine: Loading module `boot():/boot/fde-mount.elf`...
+   1.981 limine: Loading module `boot():/boot/virtio-net.elf`...
+   1.989 limine: Loading module `boot():/boot/udp-stack.elf`...
+   1.996 limine: Loading module `boot():/boot/scanout-virtio-gpu.elf`...
+   2.005 limine: Loading module `boot():/boot/scanout-limine.elf`...
+   2.013 limine: Loading module `boot():/boot/compositor.elf`...
+   2.022 limine: Loading module `boot():/boot/virtio-input.elf`...
+   2.035 limine: Loading module `boot():/boot/usb-host.elf`...
+   2.045 limine: Loading module `boot():/boot/ccid.elf`...
+   2.054 limine: Loading module `boot():/boot/terminal-window.elf`...
+   2.073 limine: Loading module `boot():/boot/ping.elf`...
+   2.082 limine: Loading module `boot():/boot/sprouty.elf`...
+   2.092 limine: Loading module `boot():/boot/tree.elf`...
+   2.103 limine: Loading module `boot():/boot/worm.elf`...
+   2.116 limine: Loading module `boot():/boot/hello-window.elf`...
+   2.125 limine: Loading module `boot():/boot/faultme.elf`...
+   2.134 limine: Loading module `boot():/boot/regression-probe.elf`...
+   2.143 limine: Loading module `boot():/boot/regress-victim.elf`...
+   2.152 limine: Loading module `boot():/boot/audit-tail.elf`...
+   2.160 limine: Loading module `boot():/boot/shell.elf`...
+   2.173 === CambiOS Microkernel [v0.3.0] ===
+   2.174 Booted via Limine
+   2.174 
+   2.175 HHDM offset: 0xffff800000000000
+   2.175 Memory map: 49 entries
+   2.176   [ 0] 0x00000000001000 - 0x00000000053000 len=0x52000 (Bootloader)
+   2.176   [ 1] 0x00000000053000 - 0x0000000009f000 len=0x4c000 (Usable)
+   2.177   [ 2] 0x0000000009fc00 - 0x000000000a0000 len=0x400 (Reserved)
+   2.178   [ 3] 0x000000000f0000 - 0x00000000100000 len=0x10000 (Reserved)
+   2.179   [ 4] 0x00000000100000 - 0x000000bf581000 len=0xbf481000 (Usable)
+   2.179   [ 5] 0x000000bf581000 - 0x000000bf586000 len=0x5000 (Bootloader)
+   2.180   [ 6] 0x000000bf586000 - 0x000000bf5c5000 len=0x3f000 (Usable)
+   2.180   [ 7] 0x000000bf5c5000 - 0x000000bf606000 len=0x41000 (Bootloader)
+   2.182   [ 8] 0x000000bf606000 - 0x000000bf607000 len=0x1000 (Usable)
+   2.182   [ 9] 0x000000bf607000 - 0x000000bf608000 len=0x1000 (Bootloader)
+   2.183   [10] 0x000000bf608000 - 0x000000bf609000 len=0x1000 (Usable)
+   2.185   [11] 0x000000bf609000 - 0x000000bf6af000 len=0xa6000 (Bootloader)
+   2.185   [12] 0x000000bf6af000 - 0x000000bfc3d000 len=0x58e000 (Executable)
+   2.186   [13] 0x000000bfc3d000 - 0x000000bff1f000 len=0x2e2000 (Bootloader)
+   2.186   [14] 0x000000bff1f000 - 0x000000bff34000 len=0x15000 (Usable)
+   2.186   [15] 0x000000bff34000 - 0x000000bffdc000 len=0xa8000 (Bootloader)
+   2.187   [16] 0x000000bffdc000 - 0x000000c0000000 len=0x24000 (Reserved)
+   2.188   [17] 0x000000fe000000 - 0x000000fe300000 len=0x300000 (Framebuffer)
+   2.189   [18] 0x000000feffc000 - 0x000000ff000000 len=0x4000 (Reserved)
+   2.190   [19] 0x000000fffc0000 - 0x00000100000000 len=0x40000 (Reserved)
+   2.190   [20] 0x00000100000000 - 0x0000013fee8000 len=0x3fee8000 (Usable)
+   2.191   [21] 0x0000013fee8000 - 0x0000013fef9000 len=0x11000 (Executable)
+   2.192   [22] 0x0000013fef9000 - 0x0000013ff00000 len=0x7000 (Executable)
+   2.193   [23] 0x0000013ff00000 - 0x0000013ff08000 len=0x8000 (Executable)
+   2.194   [24] 0x0000013ff08000 - 0x0000013ff12000 len=0xa000 (Executable)
+   2.194   [25] 0x0000013ff12000 - 0x0000013ff15000 len=0x3000 (Executable)
+   2.195   [26] 0x0000013ff15000 - 0x0000013ff1f000 len=0xa000 (Executable)
+   2.196   [27] 0x0000013ff1f000 - 0x0000013ff29000 len=0xa000 (Executable)
+   2.196   [28] 0x0000013ff29000 - 0x0000013ff33000 len=0xa000 (Executable)
+   2.198   [29] 0x0000013ff33000 - 0x0000013ff3f000 len=0xc000 (Executable)
+   2.198   [30] 0x0000013ff3f000 - 0x0000013ff4a000 len=0xb000 (Executable)
+   2.199   [31] 0x0000013ff4a000 - 0x0000013ff67000 len=0x1d000 (Executable)
+   2.200   [32] 0x0000013ff67000 - 0x0000013ff6c000 len=0x5000 (Executable)
+   2.200   [33] 0x0000013ff6c000 - 0x0000013ff7a000 len=0xe000 (Executable)
+   2.201   [34] 0x0000013ff7a000 - 0x0000013ff80000 len=0x6000 (Executable)
+   2.203   [35] 0x0000013ff80000 - 0x0000013ff8c000 len=0xc000 (Executable)
+   2.203   [36] 0x0000013ff8c000 - 0x0000013ff95000 len=0x9000 (Executable)
+   2.203   [37] 0x0000013ff95000 - 0x0000013ff9f000 len=0xa000 (Executable)
+   2.205   [38] 0x0000013ff9f000 - 0x0000013ffa9000 len=0xa000 (Executable)
+   2.205   [39] 0x0000013ffa9000 - 0x0000013ffb3000 len=0xa000 (Executable)
+   2.206   [40] 0x0000013ffb3000 - 0x0000013ffbd000 len=0xa000 (Executable)
+   2.206   [41] 0x0000013ffbd000 - 0x0000013ffc7000 len=0xa000 (Executable)
+   2.207   [42] 0x0000013ffc7000 - 0x0000013ffd1000 len=0xa000 (Executable)
+   2.208   [43] 0x0000013ffd1000 - 0x0000013ffdb000 len=0xa000 (Executable)
+   2.209   [44] 0x0000013ffdb000 - 0x0000013ffe8000 len=0xd000 (Executable)
+   2.209   [45] 0x0000013ffe8000 - 0x0000013fff2000 len=0xa000 (Executable)
+   2.211   [46] 0x0000013fff2000 - 0x0000013fffd000 len=0xb000 (Executable)
+   2.211   [47] 0x0000013fffd000 - 0x00000140000000 len=0x3000 (Executable)
+   2.212   [48] 0x0000fd00000000 - 0x00010000000000 len=0x300000000 (Reserved)
+   2.212 Framebuffers: 1 display(s)
+   2.214   [0] 1024x768 @ 0xfe000000 pitch=4096 bpp=32 format=R8<<16 G8<<8 B8<<0
+   2.214 [fbcon] console on framebuffer 0: 64x48 cells (+172 Mcycles since kmain)
+   2.214 
+   2.215 ✓ Kernel heap: 4096 KB at virt 0xffff800000200000 (phys 0x200000, region 3132932 KB)
+   2.217 ✓ Frame allocator: 1044415 free frames (4079 MB of 5118 MB tracked)
+   3.174 ✓ Kernel object tables: 9728 slots × (12368 + 568) bytes = 122892 KiB, tier=tier3, binding=unconstrained, phys=0x600000
+   3.176 ✓ Audit: initialized (16 pages, 1023 event slots, ring phys=0x100000)
+   3.176 ✓ Tombstone page allocated at phys 0x110000
+   3.176 ✓ GDT loaded (kernel CS=0x8, SS=0x10)
+   3.178 ✓ CR0/CR4 owned (SMEP true, SMAP true, UMIP true; x87/SSE off, rdtsc ring 0 only)
+   3.178 ✓ IDT loaded
+   3.178 ✓ SYSCALL/SYSRET configured
+   3.178   ✓ Process 0 (gen 0) heap at 0x7e03000
+   3.180   ✓ Process 1 (gen 0) heap at 0x8203000
+   3.181   ✓ Process 2 (gen 0) heap at 0x8603000
+   3.181 ✓ Process table initialized
+   3.182 ✓ IPC manager ready [interceptor active, per-endpoint sharding enabled]
+   3.183   ✓ Capability manager initialized with 3 processes
+   3.184 ✓ Bootstrap identity bound (hardware-backed public key)
+   3.184   Principal: 86763cb0b855cd6c… (AID prefix: f681)
+   3.186 ✓ Object store initialized (RAM, disk upgrade deferred to first use)
+   3.186 Registering 27 boot module(s)...
+   3.187   ✓ Boot manifest transcribed: 21 spawn row(s), 23 reserved endpoint(s)
+   3.188   ✓ Registered init (created after the module loop)
+   3.188   Module 0: manifest.bin (11439 bytes at 0xffff80013fffd000)
+   3.188     ✓ (pass 1)
+   3.189   Module 1: init (43432 bytes at 0xffff80013fff2000)
+   3.190     ✓ (pass 1)
+   3.190   Module 2: policy-service (39296 bytes at 0xffff80013ffe8000)
+   3.190     ✓ Registered (spawned per manifest)
+   3.191   Module 3: key-store-service (51640 bytes at 0xffff80013ffdb000)
+   3.191     ✓ Registered (spawned per manifest)
+   3.192   Module 4: fs-service (36952 bytes at 0xffff80013ffd1000)
+   3.192     ✓ Registered (spawned per manifest)
+   3.193   Module 5: virtio-blk (38136 bytes at 0xffff80013ffc7000)
+   3.194     ✓ Registered (spawned per manifest)
+   3.195   Module 6: nvme (39480 bytes at 0xffff80013ffbd000)
+   3.195     ✓ Registered (spawned per manifest)
+   3.196   Module 7: fde-mount (36896 bytes at 0xffff80013ffb3000)
+   3.197     ✓ Registered (spawned per manifest)
+   3.197   Module 8: virtio-net (37496 bytes at 0xffff80013ffa9000)
+   3.198     ✓ Registered (spawned per manifest)
+   3.199   Module 9: udp-stack (37952 bytes at 0xffff80013ff9f000)
+   3.199     ✓ Registered (spawned per manifest)
+   3.200   Module 10: scanout-virtio-gpu (37448 bytes at 0xffff80013ff95000)
+   3.201     ✓ Registered (spawned per manifest)
+   3.201   Module 11: scanout-limine (32784 bytes at 0xffff80013ff8c000)
+   3.202     ✓ Registered (spawned per manifest)
+   3.202   Module 12: compositor (46928 bytes at 0xffff80013ff80000)
+   3.203     ✓ Registered (spawned per manifest)
+   3.204   Module 13: virtio-input (20728 bytes at 0xffff80013ff7a000)
+   3.204     ✓ Registered (spawned per manifest)
+   3.205   Module 14: usb-host (56592 bytes at 0xffff80013ff6c000)
+   3.206     ✓ Registered (spawned per manifest)
+   3.207   Module 15: ccid (17000 bytes at 0xffff80013ff67000)
+   3.207     ✓ Registered (spawned per manifest)
+   3.209   Module 16: terminal-window (115448 bytes at 0xffff80013ff4a000)
+   3.209     ✓ Registered (spawned per manifest)
+   3.209   Module 17: ping (42592 bytes at 0xffff80013ff3f000)
+   3.209     ✓ Registered (spawned per manifest)
+   3.210   Module 18: sprouty (47904 bytes at 0xffff80013ff33000)
+   3.211     ✓ Registered (spawned per manifest)
+   3.212   Module 19: tree (39848 bytes at 0xffff80013ff29000)
+   3.212     ✓ Registered (spawned per manifest)
+   3.213   Module 20: worm (38576 bytes at 0xffff80013ff1f000)
+   3.214     ✓ Registered (spawned per manifest)
+   3.214   Module 21: hello-window (38384 bytes at 0xffff80013ff15000)
+   3.214     ✓ Registered (spawned per manifest)
+   3.215   Module 22: faultme (9136 bytes at 0xffff80013ff12000)
+   3.216     ✓ Registered (spawned per manifest)
+   3.217   Module 23: regression-probe (38056 bytes at 0xffff80013ff08000)
+   3.217     ✓ Registered (spawned per manifest)
+   3.219   Module 24: regress-victim (30232 bytes at 0xffff80013ff00000)
+   3.219     ✓ Registered (spawned per manifest)
+   3.220   Module 25: audit-tail (27688 bytes at 0xffff80013fef9000)
+   3.220     ✓ Registered (spawned per manifest)
+   3.220   Module 26: shell (68680 bytes at 0xffff80013fee8000)
+   3.221     ✓ Registered (spawned per manifest)
+   3.222 ✓ 25 module(s) registered; nothing auto-started — init spawns per manifest
+   3.225 ✓ init created as PID 1: task 1 process 3 (endpoint 1, manifest at 0x1000000)
+   3.226 ✓ Task scheduler initialized
+   3.226 ✓ IPC subsystem ready
+   3.226 ✓ Capability manager ready
+   3.226 
+   3.226 Scheduler: 2 tasks, current: Some(TaskId(0))
+   3.227 [boot] +4521 Mcycles since kmain
+   3.227 
+   3.227 Starting scheduler event loop...
+   3.227 
+   3.228 Initializing hardware interrupts...
+   3.229   0x9f000..0xa0000 Reserved (1 pages, uncacheable)
+   3.229   0xf0000..0x100000 Reserved (16 pages, uncacheable)
+   3.230   0xbffdc000..0xc0000000 Reserved (36 pages, uncacheable)
+   3.231   0xfeffc000..0xff000000 Reserved (4 pages, uncacheable)
+   3.232   0xfffc0000..0x100000000 Reserved (64 pages, uncacheable)
+   3.233 ✓ ACPI regions mapped into HHDM (121 pages)
+   3.278 ✓ PCI: 8 device(s) discovered
+   3.279   PCI 00:00.0 — 8086:1237 class 06:00
+   3.279   PCI 00:01.0 — 8086:7000 class 06:01
+   3.279   PCI 00:01.1 — 8086:7010 class 01:01
+   3.280     BAR4: 0xc0a0 size=16 I/O
+   3.281   PCI 00:01.3 — 8086:7113 class 06:80
+   3.282   PCI 00:02.0 — 1af4:1050 class 03:00
+   3.282     BAR0: 0xfe000000 size=8388608 MMIO
+   3.282     BAR2: 0xe0000000000 size=16384 MMIO
+   3.282     BAR4: 0xfebd4000 size=4096 MMIO
+   3.285   PCI 00:03.0 — 1af4:1000 class 02:00
+   3.286     BAR0: 0xc080 size=32 I/O
+   3.286     BAR4: 0xe0000004000 size=16384 MMIO
+   3.287   PCI 00:04.0 — 1af4:1001 class 01:00
+   3.287     BAR0: 0xc000 size=128 I/O
+   3.287     BAR1: 0xfebd5000 size=4096 MMIO
+   3.288     BAR4: 0xe0000008000 size=16384 MMIO
+   3.288   PCI 00:05.0 — 1b36:000d class 0c:03
+   3.289     BAR0: 0xfebd0000 size=16384 MMIO
+   3.289 
+   3.289   PIC disabled (remapped to 0xF0, masked)
+   3.290   IA32_APIC_BASE = 0xfee00900
+   3.291   APIC MMIO Mapped: phys=0xfee00000 virt=0xffff8000fee00000 (uncacheable)
+   3.292   Enabling APIC via SIVR...
+   3.292   APIC enabled: phys=0xfee00000 virt=0xffff8000fee00000 id=0
+   3.294   Per-CPU data initialized (BSP, APIC ID=0)
+   3.294   Parsing ACPI tables (RSDP @ 0xf64b0)...
+   3.294   MADT: 1 I/O APIC(s), 5 override(s), LAPIC @ 0xfee00000
+   3.294   I/O APIC MMIO Mapped: phys=0xfec00000
+   3.295   I/O APIC: id=0 phys=0xfec00000 virt=0xffff8000fec00000 pins=24
+   3.296   ✓ I/O APIC initialized
+   3.297   Device vectors 33-56 dispatch to the device IRQ handler
+   3.298   Emergency stacks: 3 x 8 KiB (NMI, double fault, machine check)
+   3.299   IRQ 1: keyboard → GSI 1 → vector 34 (dest=CPU 0)
+   3.299   IRQ 3: COM2 → GSI 3 → vector 36 (dest=CPU 0)
+   3.300   IRQ 4: COM1/serial → GSI 4 → vector 37 (dest=CPU 0)
+   3.301   IRQ 12: PS/2 mouse → GSI 12 → vector 45 (dest=CPU 0)
+   3.302   IRQ 14: primary IDE → GSI 14 → vector 47 (dest=CPU 0)
+   3.302   IRQ 15: secondary IDE → GSI 15 → vector 48 (dest=CPU 0)
+   3.303   ✓ Device IRQs routed via I/O APIC
+   3.303   Calibrating APIC timer against the PIT (~10 ms window)...
+   3.534   APIC timer: 100Hz (bus=1435MHz, count=14357791, div=16)
+   3.535   ✓ Interrupts enabled (APIC timer + device IRQs)
+   3.535 ✓ APIC-driven scheduling active
+   3.536 PAT (BSP) = 0x0000010500070106; APs inherit it
+   3.536 Starting application processors...
+   3.537   Single-CPU system (BSP only)
+   3.763 [init] CambiOS init starting
+   3.765 [init] manifest parsed; supervising boot wave
+   3.765 [init] spawning policy-service
+   3.769   [Spawn] policy service identified; enforcement starts at its registration
+   3.770   [Spawn] 'policy-service' → task 2 process 4 (parent=task 1, cpu 0)
+   3.770   [Policy] policy service listening on endpoint 22; enforcement enabled
+   3.772 [POLICY] ready on endpoint 22; 22 syscall profiles from the manifest
+   3.773 [init]   policy-service ready after 0 ticks
+   3.773 [init] spawning key-store-service
+   3.779   [Spawn] 'key-store-service' → task 3 process 5 (parent=task 1, cpu 0)
+   3.780 [KS] vault initialized (no operator key; caller entries only)
+   3.780 [KS] ready on endpoint 17
+   3.780 [init]   key-store-service ready after 0 ticks
+   3.780 [init] spawning fs-service
+   3.866   [Spawn] 'fs-service' → task 4 process 6 (parent=task 1, cpu 0)
+   3.866 [FS] ready on endpoint 16
+   3.867 [FS] seeded demo objects
+   3.867 [init]   fs-service ready after 0 ticks
+   3.868 [init] spawning virtio-blk
+   3.948   [Spawn] 'virtio-blk' → task 5 process 7 (parent=task 1, cpu 0)
+   3.954 [BLK] capacity (sectors): 0x0000000000020000
+   3.955 [BLK] capacity (4 KiB blocks): 0x0000000000004000
+   3.956 [BLK] self-test: read LBA 0 FAILED, status=n/a
+   3.956 [BLK] self-test: flush FAILED
+   3.957 [BLK] ready on endpoint 24 (virtio-blk)
+   3.957 [BLK] ready on endpoint 26 (virtio-blk / kernel)
+   3.958 [init]   virtio-blk ready after 0 ticks
+   3.958 [init] spawning fde-mount
+   4.073   [Spawn] 'fde-mount' → task 6 process 8 (parent=task 1, cpu 0)
+   4.073 [init]   fde-mount ready after 1 ticks
+   4.073 [init] spawning virtio-net
+   4.545   [Spawn] 'virtio-net' → task 7 process 9 (parent=task 1, cpu 0)
+   4.545 [FDE-MOUNT] starting on endpoint 32
+   4.546 [FDE-MOUNT] no PIV backend (degraded mode); skipping FDE unlock
+   4.655   [Exit] pid=8 task=6 code=0 (reclaimed 64 cap(s), 0 chan(s), 0 cluster(s), heap+vma+pt)
+   4.656 [NET] ready on endpoint 20 (virtio-net)
+   4.657 [init]   virtio-net ready after 1 ticks
+   4.657 [init] spawning udp-stack
+   4.658   [Spawn] 'udp-stack' → task 8 process 8 (parent=task 1, cpu 0)
+   4.659 [UDP] ERROR: ARP resolution failed for gateway
+   4.660 [UDP] ready on endpoint 21
+   4.660 [init]   udp-stack ready after 0 ticks
+   4.661 [init] spawning scanout-virtio-gpu
+   4.663   [Spawn] 'scanout-virtio-gpu' → task 9 process 10 (parent=task 1, cpu 0)
+   4.664 [SCANOUT-VGPU] starting (Phase Scanout-4.b)
+   4.664 [SCANOUT-VGPU] found device index=4
+   4.665 [SCANOUT-VGPU] mapping BAR 2
+   4.667 [SCANOUT-VGPU] scanout 0: 1280x800
+   4.667 [SCANOUT-VGPU] registered endpoint 27
+   4.667 [init]   scanout-virtio-gpu ready after 0 ticks
+   4.667 [init] spawning compositor
+   4.671   [Spawn] 'compositor' → task 10 process 11 (parent=task 1, cpu 0)
+   4.672 [COMPOSITOR] Phase Scanout-2 (ADR-014)
+   4.673 [COMPOSITOR] registered endpoint 28
+   4.673 [COMPOSITOR] registered endpoint 30 (input)
+   4.673 [COMPOSITOR] cluster_create returned negative rc
+   4.674 [COMPOSITOR] cluster_create failed; continuing without cluster
+   4.674 [COMPOSITOR] sent RegisterCompositor
+   4.682 [SCANOUT-VGPU] backing pages=1000
+   4.682 [COMPOSITOR] received WelcomeCompositor
+   4.683 [COMPOSITOR] paired with scanout-driver; headless until a display connects
+   4.684 [init]   compositor ready after 1 ticks
+   4.685 [init] spawning virtio-input
+   4.687   [Spawn] 'virtio-input' → task 11 process 12 (parent=task 1, cpu 0)
+   4.688 [VIRTIO-INPUT] starting (ADR-012 Input-1)
+   4.688 [VIRTIO-INPUT] no supported devices; entering idle
+   4.689 [SCANOUT-VGPU] virtio-gpu resource bound to scanout 0
+   4.690 [init]   virtio-input ready after 0 ticks
+   4.690 [init] spawning terminal-window
+   4.693   [Spawn] 'terminal-window' → task 12 process 13 (parent=task 1, cpu 0)
+   4.702   [ChannelCreate] pid=10 id=0 pages=1000 role=Consumer → vaddr=0x103f7000
+   4.704 [SCANOUT-VGPU] scanout channel id=0x0000000000000000
+   4.704 [SCANOUT-VGPU] DisplayConnected sent
+   4.704 [terminal-window] starting
+   4.705   [ChannelAttach] pid=11 channel=0 → vaddr=0x10000000
+   4.706 [COMPOSITOR] display connected: 1280x800; scanout bound
+   4.712   [ChannelCreate] pid=11 id=1 pages=768 role=Consumer → vaddr=0x103e8000
+   4.713 [COMPOSITOR] window created
+   4.713   [ChannelAttach] pid=13 channel=1 → vaddr=0x10000000
+   4.713 [terminal-window] terminal layer open
+   4.715 [init]   terminal-window ready after 0 ticks
+   4.715 [init] spawning usb-host
+   4.718   [Spawn] 'usb-host' → task 13 process 14 (parent=task 1, cpu 0)
+   4.720 [COMPOSITOR] composited client frame
+   4.721 [USB-HOST] xhci detected
+   4.722 [USB-HOST]   MMIO paddr = 0x00000000febd0000
+   4.723 [USB-HOST]   MMIO size  = 0x0000000000004000
+   4.724 [COMPOSITOR] composited client frame
+   4.724 [USB-HOST]   MMIO vaddr = 0x0000000010000000
+   4.724 [USB-HOST]   HCIVERSION = 256
+   4.725 [USB-HOST]   CapLength  = 64
+   4.725 [USB-HOST]   MaxSlots   = 64
+   4.725 [USB-HOST]   MaxIntrs   = 16
+   4.726 [USB-HOST]   MaxPorts   = 8
+   4.727 [USB-HOST]   MaxScrPads = 0
+   4.728 [USB-HOST]   AC64       = 1
+   4.728 [USB-HOST]   DBOFF      = 0x0000000000002000
+   4.728 [USB-HOST]   RTSOFF     = 0x0000000000001000
+   4.729 [USB-HOST] BIOS handoff: no legacy-support capability
+   4.729 [USB-HOST] controller bring-up OK
+   4.730 [USB-HOST]   scratchpad pages = 0
+   4.730 [USB-HOST]   DCBAA paddr      = 0x000000000c577000
+   4.732 [USB-HOST]   command ring     = 0x000000000c578000
+   4.732 [USB-HOST]   event ring       = 0x000000000c579000
+   4.732 [USB-HOST]   ERST paddr       = 0x000000000c57a000
+   4.734 [USB-HOST]   USBSTS post-RUN  = 0x0000000000000000
+   4.734 [USB-HOST] settling ports (connect debounce)
+   9.277 [USB-HOST] port enumeration:
+   9.277 [USB-HOST]   port 1
+   9.278 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.279 [USB-HOST]   port 2
+   9.279 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.279 [USB-HOST]   port 3
+   9.280 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.280 [USB-HOST]   port 4
+   9.280 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.280 [USB-HOST]   port 5
+   9.282 [USB-HOST]     PORTSC = 0x00000000000206e1
+   9.282 [USB-HOST]     CCS=1 PED=0
+   9.282 [USB-HOST]     PP=1
+   9.282 [USB-HOST]     PR=0
+   9.282 [USB-HOST]     speed=1
+   9.282 [USB-HOST]   port 6
+   9.284 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.284 [USB-HOST]   port 7
+   9.284 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.284 [USB-HOST]   port 8
+   9.284 [USB-HOST]     PORTSC = 0x00000000000202a0
+   9.285 [USB-HOST] NoOp Command...
+   9.286 [USB-HOST]   NoOp OK
+   9.286 [USB-HOST] -- device on port 5
+   9.286 [USB-HOST] resetting port 5
+   9.288 [USB-HOST]   reset OK; PED=1
+   9.288 [USB-HOST]   port speed = 1
+   9.288 [USB-HOST] Enable Slot Command...
+   9.288 [USB-HOST]   Enable Slot OK; slot_id = 1
+   9.288 [USB-HOST] Address Device Command...
+   9.290 [USB-HOST]   Address Device OK; slot state = 2
+   9.290 [USB-HOST] GET_DESCRIPTOR(Device)...
+   9.290 [USB-HOST]   bLength = 18
+   9.290 [USB-HOST]   bDescriptorType = 1
+   9.291 [USB-HOST]   bcdUSB = 0x0000000000000110
+   9.292 [USB-HOST]   bDeviceClass = 0
+   9.292 [USB-HOST]   bDeviceSubClass = 0
+   9.293 [USB-HOST]   bDeviceProtocol = 0
+   9.293 [USB-HOST]   bMaxPacketSize0 = 64
+   9.293 [USB-HOST]   idVendor = 0x00000000000008e6
+   9.294 [USB-HOST]   idProduct = 0x0000000000004433
+   9.294 [USB-HOST]   bcdDevice = 0x0000000000000000
+   9.295 [USB-HOST]   bNumConfigurations = 1
+   9.296 [USB-HOST] Evaluate Context: EP0 MPS 8
+   9.296 [USB-HOST]                  -> 64
+   9.296 [USB-HOST]   Evaluate Context OK
+   9.297 [USB-HOST] GET_DESCRIPTOR(Configuration)...
+   9.298 [USB-HOST]   wTotalLength = 93
+   9.298 [USB-HOST]   CCID interface found:
+   9.299 [USB-HOST]     bConfigurationValue = 1
+   9.299 [USB-HOST]     bInterfaceNumber = 0
+   9.299 [USB-HOST]     bulk IN  addr = 0x0000000000000082
+   9.300 [USB-HOST]              MPS  = 64
+   9.301 [USB-HOST]     bulk OUT addr = 0x0000000000000003
+   9.301 [USB-HOST]              MPS  = 64
+   9.301 [USB-HOST] SET_CONFIGURATION; bConfigurationValue = 1
+   9.303 [USB-HOST]   SET_CONFIGURATION OK
+   9.303 [USB-HOST] Configure Endpoint Command...
+   9.304 [USB-HOST]   Configure Endpoint OK; slot state = 3
+   9.305 [USB-HOST]   bulk IN  DCI=5
+   9.305 [USB-HOST]   bulk OUT DCI=6
+   9.305 [USB-HOST] ready on endpoint 31
+   9.305 [init]   usb-host ready after 20 ticks
+   9.306 [init] spawning ccid
+   9.310   [Spawn] 'ccid' → task 14 process 15 (parent=task 1, cpu 0)
+   9.310 [CCID] ready on endpoint 33
+   9.310 [CCID] PC_to_RDR_GetSlotStatus (slot=1, seq=0)
+   9.311 [init]   ccid ready after 0 ticks
+   9.311 [init] spawning audit-tail
+   9.314   [Spawn] 'audit-tail' → task 15 process 16 (parent=task 1, cpu 0)
+   9.315 [CCID]   bulk OUT bytes written = 10
+   9.315 [AUDIT-TAIL] starting
+   9.315   [AuditAttach] pid=16 → vaddr=0x10000000 (16 pages)
+   9.317 [AUDIT-TAIL] attached, capacity=1023
+   9.317 [init]   audit-tail ready after 0 ticks
+   9.317 [init] spawning shell
+   9.319   [Spawn] 'shell' → task 16 process 17 (parent=task 1, cpu 0)
+   9.320 [CCID]   bulk IN bytes read = 10
+   9.320 [CCID]   bSlot = 1
+   9.320 [CCID]   bSeq = 0
+   9.321 [CCID]   bStatus = 0x02
+   9.321 [CCID]     ICC presence = absent
+   9.322 [CCID]     command status = succeeded
+   9.322 [CCID]   bError = 0
+   9.322 [CCID]   bClockStatus = 0
+   9.324 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.325 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.326 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.328 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.329 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.330 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.332 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.333 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.334 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.335 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.337 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.337 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.339 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.340 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.342 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.343 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.344 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.344 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.346 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.348 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.348 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.349 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.351 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.352 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.354 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.354 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.356 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.356 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.358 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.360 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.360 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.361 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.363 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.364 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.365 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.366 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.368 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.368 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.370 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.371 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.372 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.374 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.375 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.375 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.377 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.378 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.380 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.380 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.382 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.382 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.384 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.385 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.386 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.387 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.388 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.390 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.391 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.392 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.394 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.395 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.396 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.397 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.398 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.400 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.401 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.403 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.403 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.404 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.407 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.407 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.408 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.409 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.411 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.412 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.414 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.414 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.415 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.417 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.418 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.419 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.420 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.421 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.423 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.424 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.425 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.426 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.427 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.428 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.430 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.431 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.433 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.433 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.434 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.436 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.437 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.438 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.438 [Shell] ready on endpoint 18
+   9.438 
+   9.438 CambiOS Shell v0.1
+   9.439 Type 'help' for available commands.
+   9.440 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.441 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.443 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.444 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.445 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.447 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.447 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.449 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.450 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.451 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.453 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.453 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.454 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.455 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.457 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.458 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.459 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.460 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.461 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.462 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.463 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.466 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.466 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.467 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.468 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.469 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.470 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.472 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.473 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.475 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.475 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.476 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.477 [init]   shell ready after 0 ticks
+   9.480 [init] ready ticks: policy-service=0 key-store-service=0 fs-service=0 virtio-blk=0 fde-mount=1 virtio-net=1 udp-stack=0 scanout-virtio-gpu=0 compositor=1 virtio-input=0 terminal-window=0 usb-host=20 ccid=0 audit-tail=0 shell=0
+   9.481 [init] boot wave settled: 15 ready, 0 spawn-failed, 0 dep-failed, 6 on-demand; 23 ticks since init started
+   9.483 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.485 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.485 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.487 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.488 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.488 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.490 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.491 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.492 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.493 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.494 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.495 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.496 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.498 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.500 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.500 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.501 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.502 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.504 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.505 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.508 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.508 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.509 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.510 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.511 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.512 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.513 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.514 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.516 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.517 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.519 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.519 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.520 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.522 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.522 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.524 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.525 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.526 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.528 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.529 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.531 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.532 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.532 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.533 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.535 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.536 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.537 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.538 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.539 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.541 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.542 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.543 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.545 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.545 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.546 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.548 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.549 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.550 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.551 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.554 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.554 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.555 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.556 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.557 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.559 cambios@z6Mk...Eyia> [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.561 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.561 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.563 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.564 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.565 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.566 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.567 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.569 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.570 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.571 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.573 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.573 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.575 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.575 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.577 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.578 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.580 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.580 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.581 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.583 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.584 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.585 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.586 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.588 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.589 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.590 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.591 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.592 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.594 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.595 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.596 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.598 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.599 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.600 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.601 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.602 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.603 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.605 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.606 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.607 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.608 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.610 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.612 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.612 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.614 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.616 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.616 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.618 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.619 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.620 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.622 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.622 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.623 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.624 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.625 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.627 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.628 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.630 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.631 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.632 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.632 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.634 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.635 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.636 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.637 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.639 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.640 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.641 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.642 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.644 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.644 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.645 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.647 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.648 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.649 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.651 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.651 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.652 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.654 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.656 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.657 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.657 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.659 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.660 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.661 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.663 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.663 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.664 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.666 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.668 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.668 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.670 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.671 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.673 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.673 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.675 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.677 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.677 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.679 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.679 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.680 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.681 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.682 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.685 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.685 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.686 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.687 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.689 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.689 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.691 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.692 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.693 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.694 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.695 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.696 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.698 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.699 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.700 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.701 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.702 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.704 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.705 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.706 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.707 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.708 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.709 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.711 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.713 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.713 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.714 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.717 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.717 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.718 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.719 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.720 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.722 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.722 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.724 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.725 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.726 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.727 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.729 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.730 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.732 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.732 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.734 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.735 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.736 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.738 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.739 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.739 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.741 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.742 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.743 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.744 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.745 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.746 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.747 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.749 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.750 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.752 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.752 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.753 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.755 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.756 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.757 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.758 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.761 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.761 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.762 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.763 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.764 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.765 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.766 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.768 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.769 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.770 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.772 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.773 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.774 [AUDIT-TAIL] cap.granted pid=14 as z6Mk...BPfD
+   9.775 [AUDIT-TAIL] loader.binary_loaded pid=0
+   9.776 [AUDIT-TAIL] proc.created pid=15 as z6Mk...4ccz
+   9.778 [AUDIT-TAIL] cap.granted pid=15 as z6Mk...4ccz
+   9.778 [AUDIT-TAIL] loader.binary_loaded pid=0
+   9.780 [AUDIT-TAIL] proc.created pid=16 as z6Mk...ePdm
+   9.780 [AUDIT-TAIL] ipc.send pid=15 as z6Mk...4ccz
+   9.781 [AUDIT-TAIL] loader.binary_loaded pid=0
+   9.782 [AUDIT-TAIL] proc.created pid=17 as z6Mk...Eyia
+   9.784 [AUDIT-TAIL] cap.granted pid=17 as z6Mk...Eyia
+   9.785 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.787 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.787 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.788 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.790 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.791 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.792 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.793 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.794 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.795 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.797 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.799 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.799 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.801 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.802 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.803 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.804 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.805 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.806 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.808 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.809 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.810 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.812 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.813 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.814 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.815 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.816 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.818 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.818 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.820 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.821 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.822 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.823 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.824 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.827 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.828 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.828 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.830 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.831 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.832 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.833 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.835 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.835 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.836 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.838 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.839 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.840 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.842 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.843 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.844 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.846 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.846 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.847 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.849 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.850 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.851 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.852 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.854 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.855 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.856 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.858 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.858 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.859 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.861 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.862 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.863 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.864 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.866 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.867 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.868 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.869 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.870 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.871 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.873 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.874 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.875 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.876 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.877 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.878 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.880 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.881 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.882 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.883 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.885 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.886 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.887 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.889 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.889 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.890 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.892 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.895 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.895 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.896 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.896 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.898 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.899 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.900 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.902 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.902 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.904 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.905 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.906 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.907 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.908 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.910 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.910 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.912 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.914 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.914 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.915 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.916 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.918 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.919 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.920 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.921 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.922 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.923 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.925 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.926 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.928 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.929 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.930 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.931 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.932 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.934 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.935 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.936 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.937 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.938 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.940 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.942 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.943 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.944 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.945 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.946 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.947 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.949 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.950 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.952 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.952 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.953 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.954 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.956 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.957 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.959 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.959 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.961 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.962 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.963 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.964 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.965 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.966 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.967 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.968 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.969 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.970 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.972 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.973 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.974 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.975 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.976 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.978 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.979 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.980 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.981 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.983 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.983 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.985 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.986 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.987 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.988 [AUDIT-TAIL] meta.audit_dropped pid=0
+   9.989 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.990 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.991 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.993 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.994 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.995 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.996 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.997 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+   9.999 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.000 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.002 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.002 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.003 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.005 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.005 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.006 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.007 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.009 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.010 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.011 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.013 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.014 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.015 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.016 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.017 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.018 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.020 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.021 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.023 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.024 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.024 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.025 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.027 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.028 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.029 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.030 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.031 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.032 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.033 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.034 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.036 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.038 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.038 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.039 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.041 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.042 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.042 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.044 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.045 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.046 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.047 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.048 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.050 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.051 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.052 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.054 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.055 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.056 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.058 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.058 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.060 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.061 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.062 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.063 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.064 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.066 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.066 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.068 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.069 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.070 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.071 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.073 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.073 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.075 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.076 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.077 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.078 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.080 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.080 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.082 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.084 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.085 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.085 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.086 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.088 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.089 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.090 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.091 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.092 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.093 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.095 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.097 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.098 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.098 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.100 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.101 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.102 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.103 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.105 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.107 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.107 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.109 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.109 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.111 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.112 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.113 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.115 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.116 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.117 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.119 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.120 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.121 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.122 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.123 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.124 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.126 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.127 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.128 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.129 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.131 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.133 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.133 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.134 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.135 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.136 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.138 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.139 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.140 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.141 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.143 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.144 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.145 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.146 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.148 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.148 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.149 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.150 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.151 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.152 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.155 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.156 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.156 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.157 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.158 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.160 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.161 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.161 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.163 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.164 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.165 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.166 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.168 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.169 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.170 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.171 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.172 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.174 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.175 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.175 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.176 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.178 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.179 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.181 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.181 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.183 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.184 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.185 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.186 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.187 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.189 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.190 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.191 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.192 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.194 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.194 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.196 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.197 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.198 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.199 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.201 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.202 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.203 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.204 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.206 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.207 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.208 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.209 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.210 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.211 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.213 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.214 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.215 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.216 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.217 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.218 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.220 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.221 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.221 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.222 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.224 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.225 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.227 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.227 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.229 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.229 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.231 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.232 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.233 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.234 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.235 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.237 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.238 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.239 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.240 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.242 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.243 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.244 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.245 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.246 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.248 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.248 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.249 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.251 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.252 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.254 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.254 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.256 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.257 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.259 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.259 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.260 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.262 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.263 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.264 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.266 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.267 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.268 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.270 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.270 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.272 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.273 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.274 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.275 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.276 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.277 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.279 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.280 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.281 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.283 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.284 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.285 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.286 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.287 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.289 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.289 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.291 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.292 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.293 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.295 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.295 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.297 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.298 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.299 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.300 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.302 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.303 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.303 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.305 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.306 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.307 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.309 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.310 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.312 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.313 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.314 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.315 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.316 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.317 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.318 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.321 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.321 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.323 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.324 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.325 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.326 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.328 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.328 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.330 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.330 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.332 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.333 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.334 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.335 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.336 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.338 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.340 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.341 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.342 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.343 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.344 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.345 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.346 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.348 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.349 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.350 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.351 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.352 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.354 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.355 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.356 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.357 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.359 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.360 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.361 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.362 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.363 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.364 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.366 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.367 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.369 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.369 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.371 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.372 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.373 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.374 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.375 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.376 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.377 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.379 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.379 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.381 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.383 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.383 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.385 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.386 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.387 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.388 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.390 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.390 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.391 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.393 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.394 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.395 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.397 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.398 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.399 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.400 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.402 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.403 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.405 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.405 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.407 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.409 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.409 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.411 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.412 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.413 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.414 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.415 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.416 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.418 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.419 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.419 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.421 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.422 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.423 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.425 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.426 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.428 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.428 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.430 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.430 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.432 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.434 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.434 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.435 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.437 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.438 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.439 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.442 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.442 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.443 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.444 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.445 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.447 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.448 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.449 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.450 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.452 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.452 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.453 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.455 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.456 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.458 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.459 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.460 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.461 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.462 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.463 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.464 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.466 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.467 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.468 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.470 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.471 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.472 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.474 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.474 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.476 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.476 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.478 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.479 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.480 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.481 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.482 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.484 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.484 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.485 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.487 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.488 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.489 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.490 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.491 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.493 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.493 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.495 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.496 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.497 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.499 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.500 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.502 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.503 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.504 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.504 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.506 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.508 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.508 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.509 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.510 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.513 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.513 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.514 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.516 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.518 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.518 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.519 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.520 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.521 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.522 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.523 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.525 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.526 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.527 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.528 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.529 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.530 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.531 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.532 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.533 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.534 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.535 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.536 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.537 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.540 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.541 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.541 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.543 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.544 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.545 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.547 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.548 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.548 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.550 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.550 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.552 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.553 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.554 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.555 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.557 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.557 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.558 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.560 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.561 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.562 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.563 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.564 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.566 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.567 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.568 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.569 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.571 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.572 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.573 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.573 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.575 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.576 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.577 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.579 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.579 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.581 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.583 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.583 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.585 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.586 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.587 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.588 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.589 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.590 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.592 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.592 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.593 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.595 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.596 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.597 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.599 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.599 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.601 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.601 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.602 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.603 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.604 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.605 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.606 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.609 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.610 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.610 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.613 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.613 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.614 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.615 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.616 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.617 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.618 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.619 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.621 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.622 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.623 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.624 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.625 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.626 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.628 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.628 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.630 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.631 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.632 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.633 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.634 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.636 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.636 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.637 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.638 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.640 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.641 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.642 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.643 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.645 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.645 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.647 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.648 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.649 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.651 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.651 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.653 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.653 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.655 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.656 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.656 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.658 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.659 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.661 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.662 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.663 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.664 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.666 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.667 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.667 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.669 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.669 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.671 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.672 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.673 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.674 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.676 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.677 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.678 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.679 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.680 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.681 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.682 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.684 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.685 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.686 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.687 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.688 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.689 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.691 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.692 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.693 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.694 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.696 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.697 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.699 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.699 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.700 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.701 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.703 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.704 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.705 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.707 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.708 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.709 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.710 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.711 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.712 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.714 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.715 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.716 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.717 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.718 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.720 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.721 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.722 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.724 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.725 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.726 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.727 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.729 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.730 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.731 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.732 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.734 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.735 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.736 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.738 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.739 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.740 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.741 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.742 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.744 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.745 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.746 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.747 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.748 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.750 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.751 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.752 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.754 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.755 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.756 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.758 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.759 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.759 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.761 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.762 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.763 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.764 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.766 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.767 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.767 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.768 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.770 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.770 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.772 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.773 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.774 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.775 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.777 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.777 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.779 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.779 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.780 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.781 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.783 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.784 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.785 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.787 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.787 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.789 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.789 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.791 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.792 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.793 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.794 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.795 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.797 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.798 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.799 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.800 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.801 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.802 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.803 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.805 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.806 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.807 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.809 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.809 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.811 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.812 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.813 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.814 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.816 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.816 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.817 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.819 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.820 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.821 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.822 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.824 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.825 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.826 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.827 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.829 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.829 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.831 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.831 [AUDIT-TAIL] meta.audit_dropped pid=0
+  10.833 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.834 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.835 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.836 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.838 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.839 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.840 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.841 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.843 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.843 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.845 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.846 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.847 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.849 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.850 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.851 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.852 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.854 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.855 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.857 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.857 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.858 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.860 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.861 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.862 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.863 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.864 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.865 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.866 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.868 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.869 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.871 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.872 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.873 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.873 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.875 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.877 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.877 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.878 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.880 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.881 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.882 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.883 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.884 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.886 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.886 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.887 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.889 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.890 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.891 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.892 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.894 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.895 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.896 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.897 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.898 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.900 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.901 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.903 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.904 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.906 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.906 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.908 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.908 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.910 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.911 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.912 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.913 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.914 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.915 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.916 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.917 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.918 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.920 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.920 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.922 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.923 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.924 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.925 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.926 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.928 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.929 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.929 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.931 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.933 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.934 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.935 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.936 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.937 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.939 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.939 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.940 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.942 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.943 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.944 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.945 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.946 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.948 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.949 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.950 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.951 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.953 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.953 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.954 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.956 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.957 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.958 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.960 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.960 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.962 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.963 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.964 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.966 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.967 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.967 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.969 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.970 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.971 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.973 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.973 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.975 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.976 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.978 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.979 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.980 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.981 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.982 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  10.983 [AUDIT-TAIL] cap.granted pid=14 as z6Mk...BPfD
+  10.984 [AUDIT-TAIL] loader.binary_loaded pid=0
+  10.985 [AUDIT-TAIL] proc.created pid=15 as z6Mk...4ccz
+  10.986 [AUDIT-TAIL] cap.granted pid=15 as z6Mk...4ccz
+  10.986 [AUDIT-TAIL] loader.binary_loaded pid=0
+  10.988 [AUDIT-TAIL] proc.created pid=16 as z6Mk...ePdm
+  10.990 [AUDIT-TAIL] ipc.send pid=15 as z6Mk...4ccz
+  10.990 [AUDIT-TAIL] loader.binary_loaded pid=0
+  10.991 [AUDIT-TAIL] proc.created pid=17 as z6Mk...Eyia
+  10.992 [AUDIT-TAIL] cap.granted pid=17 as z6Mk...Eyia
+  11.115 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.117 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.118 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.119 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.120 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.121 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.123 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.124 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.126 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.126 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.128 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.128 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.130 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.130 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.132 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.133 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.134 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.135 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.136 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.138 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.139 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.140 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.141 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.142 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.143 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.145 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.147 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.147 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.148 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.149 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.151 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.152 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.153 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.154 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.156 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.157 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.158 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.159 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.160 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.161 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.162 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.164 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.165 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.166 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.167 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.169 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.170 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.171 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.172 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.174 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.174 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.175 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.176 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.178 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.179 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.180 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.182 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.183 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.185 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.187 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.187 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.189 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.190 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.191 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.345 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.346 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.347 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.350 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.350 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.352 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.352 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.355 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.355 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.357 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.357 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.358 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.359 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.361 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.362 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.364 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.365 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.366 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.368 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.369 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.371 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.371 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.373 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.374 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.375 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.376 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.377 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.380 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.380 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.381 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.382 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.384 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.385 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.386 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.387 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.388 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.389 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.391 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.392 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.393 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.395 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.396 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.397 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.398 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.400 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.401 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.402 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.403 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.405 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.406 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.407 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.410 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.410 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.411 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.412 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.413 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.415 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.416 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.417 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.418 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.420 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.420 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.422 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.424 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.575 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.576 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.578 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.579 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.581 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.582 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.583 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.585 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.586 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.587 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.589 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.591 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.592 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.593 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.595 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.596 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.597 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.598 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.600 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.601 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.602 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.603 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.604 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.606 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.607 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.608 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.610 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.610 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.611 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.613 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.614 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.615 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.616 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.617 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.619 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.621 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.621 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.622 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.624 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.626 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.627 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.627 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.629 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.631 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.632 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.633 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.634 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.636 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.637 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.639 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.640 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.642 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.643 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.645 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.646 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.648 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.650 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.651 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.654 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.656 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.658 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.660 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.661 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.663 [AUDIT-TAIL] ipc.send pid=4294967304 as z6Mk...PWPa
+  11.804 
+  11.805 EXCEPTION: DOUBLE FAULT in ring 0 (vector 8, error code 0x0)
+  11.806   RIP=0xffffffff8002df32 CS=0x8 RFLAGS=0x10082 RSP=0xffff8000000fff70 SS=0x0

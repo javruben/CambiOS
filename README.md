@@ -1,0 +1,30 @@
+# KVM boot logs for javruben/CambiOS#1
+
+These are the 11 KVM boots reported on 2026-12-02 (comments 7352337863 and 7352790786).
+
+**Host and settings**
+- Host: AMD Ryzen 9 9950X3D (Zen 5), Linux 7.2.10 (CachyOS), QEMU 11.1.3 (Arch packages).
+- QEMU arguments: `-accel kvm -cpu <cpu> -smp <n> -m 4G -cdrom cambios.iso -serial mon:stdio -nic user,model=virtio-net-pci -drive file=cambios-disk.img,if=none,format=raw,id=cambios-disk0 -device virtio-blk-pci,drive=cambios-disk0 -device qemu-xhci,id=xhci0 -device usb-ccid,bus=xhci0.0 -vga virtio -display none -no-reboot`.
+- Each boot ran in a fixed 120 s window and was not killed early on success. `rec.py` (included) recorded it.
+
+**Files in each boot directory**
+- `serial.raw`: the full serial stream, byte for byte.
+- `serial-ts.log`: the same lines, ANSI-stripped and prefixed with seconds since QEMU started.
+
+## The boots
+
+| Dir | Tree | ISO sha256 (12) | -smp / -cpu | First fault |
+|---|---|---|---|---|
+| 2026-11-30/probe-1 | main bc42efe + stall probe (8ac328b) | 749f9481fe17 | 2 / host | DOUBLE FAULT at 3.5 s |
+| 2026-11-30/probe-2 | same | 749f9481fe17 | 2 / host | GP fault, 0xc720, at 4.3 s |
+| 2026-11-30/probe-3 | same | 749f9481fe17 | 2 / host | GP fault, 0xc720, at 6.2 s |
+| 2026-11-30/probe-4 | same | 749f9481fe17 | 2 / host | QEMU exit at 6.3 s, no fault line |
+| 2026-11-30/probe-5 | same | 749f9481fe17 | 2 / host | PAGE FAULT, exec at CR2=0xe, at 5.6 s |
+| 2026-11-30/base-1 | main bc42efe | 14d501dc38f6 | 2 / host | GP fault, 0xc720, at 3.3 s |
+| 2026-12-02/prb-1 | kernel PR on main 65d7034 (fdc7a47) | 6e6c43125f29 | 2 / host | GP fault, 0xc710, at 5.4 s |
+| 2026-12-02/prb-2 | same | 6e6c43125f29 | 2 / host | QEMU exit at 3.9 s, no fault line |
+| 2026-12-02/base-1 | main bc42efe | 14d501dc38f6 | 2 / host | PAGE FAULT, 0x2, at 4.0 s |
+| 2026-12-02/base-smp1 | main bc42efe | 14d501dc38f6 | 1 / host | banner at 9.4 s, then DOUBLE FAULT at 11.8 s |
+| 2026-12-02/base-genoa | main bc42efe | 14d501dc38f6 | 2 / EPYC-Genoa | DOUBLE FAULT at 3.8 s |
+
+Every disk image was the blank 64 MiB from `make disk-img` (sha256 3b6a07d0d404).
