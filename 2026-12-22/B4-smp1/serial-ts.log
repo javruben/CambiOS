@@ -1,0 +1,647 @@
+   0.775 
+   0.777 Limine 8.7.0 (x86-64, BIOS)
+   0.777 
+   0.777 
+   0.777 
+   0.777                               CambiOS Microkernel 
+   0.778     ARROWS Select    ENTER Boot    E EditB Blank Entry
+   0.778 
+   1.745 Booting automatically in 1, press any key to stop the countdown...limine: Loading executable `boot():/boot/cambios_microkernel`...
+   1.885 limine: Loading module `boot():/boot/manifest.bin`...
+   1.891 limine: Loading module `boot():/boot/init.elf`...
+   1.899 limine: Loading module `boot():/boot/policy-service.elf`...
+   1.909 limine: Loading module `boot():/boot/key-store-service.elf`...
+   1.918 limine: Loading module `boot():/boot/fs-service.elf`...
+   1.925 limine: Loading module `boot():/boot/virtio-blk.elf`...
+   1.932 limine: Loading module `boot():/boot/nvme.elf`...
+   1.939 limine: Loading module `boot():/boot/fde-mount.elf`...
+   1.945 limine: Loading module `boot():/boot/virtio-net.elf`...
+   1.952 limine: Loading module `boot():/boot/udp-stack.elf`...
+   1.958 limine: Loading module `boot():/boot/scanout-virtio-gpu.elf`...
+   1.964 limine: Loading module `boot():/boot/scanout-limine.elf`...
+   1.971 limine: Loading module `boot():/boot/compositor.elf`...
+   1.977 limine: Loading module `boot():/boot/virtio-input.elf`...
+   1.984 limine: Loading module `boot():/boot/usb-host.elf`...
+   1.991 limine: Loading module `boot():/boot/ccid.elf`...
+   1.997 limine: Loading module `boot():/boot/terminal-window.elf`...
+   2.009 limine: Loading module `boot():/boot/ping.elf`...
+   2.016 limine: Loading module `boot():/boot/sprouty.elf`...
+   2.022 limine: Loading module `boot():/boot/tree.elf`...
+   2.028 limine: Loading module `boot():/boot/worm.elf`...
+   2.035 limine: Loading module `boot():/boot/hello-window.elf`...
+   2.042 limine: Loading module `boot():/boot/faultme.elf`...
+   2.049 limine: Loading module `boot():/boot/regression-probe.elf`...
+   2.055 limine: Loading module `boot():/boot/regress-victim.elf`...
+   2.062 limine: Loading module `boot():/boot/audit-tail.elf`...
+   2.068 limine: Loading module `boot():/boot/shell.elf`...
+   2.080 === CambiOS Microkernel [v0.3.0] ===
+   2.080 Booted via Limine
+   2.080 
+   2.081 HHDM offset: 0xffff800000000000
+   2.081 Memory map: 49 entries
+   2.082   [ 0] 0x00000000001000 - 0x00000000053000 len=0x52000 (Bootloader)
+   2.082   [ 1] 0x00000000053000 - 0x0000000009f000 len=0x4c000 (Usable)
+   2.083   [ 2] 0x0000000009fc00 - 0x000000000a0000 len=0x400 (Reserved)
+   2.084   [ 3] 0x000000000f0000 - 0x00000000100000 len=0x10000 (Reserved)
+   2.085   [ 4] 0x00000000100000 - 0x000000bf593000 len=0xbf493000 (Usable)
+   2.086   [ 5] 0x000000bf593000 - 0x000000bf598000 len=0x5000 (Bootloader)
+   2.087   [ 6] 0x000000bf598000 - 0x000000bf5d7000 len=0x3f000 (Usable)
+   2.087   [ 7] 0x000000bf5d7000 - 0x000000bf618000 len=0x41000 (Bootloader)
+   2.088   [ 8] 0x000000bf618000 - 0x000000bf619000 len=0x1000 (Usable)
+   2.089   [ 9] 0x000000bf619000 - 0x000000bf61a000 len=0x1000 (Bootloader)
+   2.090   [10] 0x000000bf61a000 - 0x000000bf61b000 len=0x1000 (Usable)
+   2.091   [11] 0x000000bf61b000 - 0x000000bf6c1000 len=0xa6000 (Bootloader)
+   2.091   [12] 0x000000bf6c1000 - 0x000000bfc46000 len=0x585000 (Executable)
+   2.092   [13] 0x000000bfc46000 - 0x000000bff1f000 len=0x2d9000 (Bootloader)
+   2.093   [14] 0x000000bff1f000 - 0x000000bff34000 len=0x15000 (Usable)
+   2.094   [15] 0x000000bff34000 - 0x000000bffdc000 len=0xa8000 (Bootloader)
+   2.095   [16] 0x000000bffdc000 - 0x000000c0000000 len=0x24000 (Reserved)
+   2.096   [17] 0x000000fe000000 - 0x000000fe300000 len=0x300000 (Framebuffer)
+   2.096   [18] 0x000000feffc000 - 0x000000ff000000 len=0x4000 (Reserved)
+   2.097   [19] 0x000000fffc0000 - 0x00000100000000 len=0x40000 (Reserved)
+   2.098   [20] 0x00000100000000 - 0x0000013fee2000 len=0x3fee2000 (Usable)
+   2.099   [21] 0x0000013fee2000 - 0x0000013fef3000 len=0x11000 (Executable)
+   2.100   [22] 0x0000013fef3000 - 0x0000013fefa000 len=0x7000 (Executable)
+   2.101   [23] 0x0000013fefa000 - 0x0000013ff02000 len=0x8000 (Executable)
+   2.101   [24] 0x0000013ff02000 - 0x0000013ff0f000 len=0xd000 (Executable)
+   2.102   [25] 0x0000013ff0f000 - 0x0000013ff12000 len=0x3000 (Executable)
+   2.103   [26] 0x0000013ff12000 - 0x0000013ff1c000 len=0xa000 (Executable)
+   2.104   [27] 0x0000013ff1c000 - 0x0000013ff26000 len=0xa000 (Executable)
+   2.105   [28] 0x0000013ff26000 - 0x0000013ff30000 len=0xa000 (Executable)
+   2.106   [29] 0x0000013ff30000 - 0x0000013ff3c000 len=0xc000 (Executable)
+   2.106   [30] 0x0000013ff3c000 - 0x0000013ff47000 len=0xb000 (Executable)
+   2.107   [31] 0x0000013ff47000 - 0x0000013ff64000 len=0x1d000 (Executable)
+   2.108   [32] 0x0000013ff64000 - 0x0000013ff69000 len=0x5000 (Executable)
+   2.109   [33] 0x0000013ff69000 - 0x0000013ff77000 len=0xe000 (Executable)
+   2.110   [34] 0x0000013ff77000 - 0x0000013ff7d000 len=0x6000 (Executable)
+   2.111   [35] 0x0000013ff7d000 - 0x0000013ff89000 len=0xc000 (Executable)
+   2.111   [36] 0x0000013ff89000 - 0x0000013ff92000 len=0x9000 (Executable)
+   2.112   [37] 0x0000013ff92000 - 0x0000013ff9c000 len=0xa000 (Executable)
+   2.113   [38] 0x0000013ff9c000 - 0x0000013ffa6000 len=0xa000 (Executable)
+   2.114   [39] 0x0000013ffa6000 - 0x0000013ffb0000 len=0xa000 (Executable)
+   2.115   [40] 0x0000013ffb0000 - 0x0000013ffba000 len=0xa000 (Executable)
+   2.116   [41] 0x0000013ffba000 - 0x0000013ffc4000 len=0xa000 (Executable)
+   2.117   [42] 0x0000013ffc4000 - 0x0000013ffce000 len=0xa000 (Executable)
+   2.117   [43] 0x0000013ffce000 - 0x0000013ffdb000 len=0xd000 (Executable)
+   2.118   [44] 0x0000013ffdb000 - 0x0000013ffe8000 len=0xd000 (Executable)
+   2.119   [45] 0x0000013ffe8000 - 0x0000013fff2000 len=0xa000 (Executable)
+   2.120   [46] 0x0000013fff2000 - 0x0000013fffd000 len=0xb000 (Executable)
+   2.121   [47] 0x0000013fffd000 - 0x00000140000000 len=0x3000 (Executable)
+   2.122   [48] 0x0000fd00000000 - 0x00010000000000 len=0x300000000 (Reserved)
+   2.122 Framebuffers: 1 display(s)
+   2.123   [0] 1024x768 @ 0xfe000000 pitch=4096 bpp=32 format=R8<<16 G8<<8 B8<<0
+   2.124 [fbcon] console on framebuffer 0: 64x48 cells (+187 Mcycles since kmain)
+   2.124 
+   2.125 ✓ Kernel heap: 4096 KB at virt 0xffff800000200000 (phys 0x200000, region 3133004 KB)
+   2.127 ✓ Frame allocator: 1044427 free frames (4079 MB of 5118 MB tracked)
+   2.135 ✓ Kernel object tables: 9722 slots × (12360 + 584) bytes = 122896 KiB, tier=tier3, binding=unconstrained, phys=0x600000
+   2.135 ✓ Audit: initialized (16 pages, 1023 event slots, ring phys=0x100000)
+   2.136 ✓ Tombstone page allocated at phys 0x110000
+   2.136 ✓ GDT loaded (kernel CS=0x8, SS=0x10)
+   2.137 ✓ CR0/CR4 owned (SMEP true, SMAP true, UMIP true; x87/SSE off, rdtsc ring 0 only)
+   2.137 ✓ IDT loaded
+   2.138 ✓ SYSCALL/SYSRET configured
+   2.139 ✓ IPC manager ready [interceptor active, per-endpoint sharding enabled]
+   2.139 ✓ Bootstrap verification key loaded (compiled-in public key)
+   2.140   Principal: a7634b314ad230a6… (AID prefix: 6925)
+   2.141 ✓ Object store initialized (RAM, disk upgrade deferred to first use)
+   2.141 Registering 27 boot module(s)...
+   2.142   ✓ Boot manifest transcribed: 21 spawn row(s), 23 reserved endpoint(s)
+   2.142   ✓ Registered init (created after the module loop)
+   2.143   Module 0: manifest.bin (11439 bytes at 0xffff80013fffd000)
+   2.143     ✓ (pass 1)
+   2.144   Module 1: init (43432 bytes at 0xffff80013fff2000)
+   2.144     ✓ (pass 1)
+   2.145   Module 2: policy-service (39384 bytes at 0xffff80013ffe8000)
+   2.145     ✓ Registered (spawned per manifest)
+   2.146   Module 3: key-store-service (51640 bytes at 0xffff80013ffdb000)
+   2.146     ✓ Registered (spawned per manifest)
+   2.147   Module 4: fs-service (51976 bytes at 0xffff80013ffce000)
+   2.147     ✓ Registered (spawned per manifest)
+   2.148   Module 5: virtio-blk (38136 bytes at 0xffff80013ffc4000)
+   2.149     ✓ Registered (spawned per manifest)
+   2.149   Module 6: nvme (39480 bytes at 0xffff80013ffba000)
+   2.150     ✓ Registered (spawned per manifest)
+   2.150   Module 7: fde-mount (36992 bytes at 0xffff80013ffb0000)
+   2.151     ✓ Registered (spawned per manifest)
+   2.151   Module 8: virtio-net (37496 bytes at 0xffff80013ffa6000)
+   2.152     ✓ Registered (spawned per manifest)
+   2.152   Module 9: udp-stack (38048 bytes at 0xffff80013ff9c000)
+   2.153     ✓ Registered (spawned per manifest)
+   2.154   Module 10: scanout-virtio-gpu (37552 bytes at 0xffff80013ff92000)
+   2.154     ✓ Registered (spawned per manifest)
+   2.155   Module 11: scanout-limine (32784 bytes at 0xffff80013ff89000)
+   2.156     ✓ Registered (spawned per manifest)
+   2.156   Module 12: compositor (46928 bytes at 0xffff80013ff7d000)
+   2.157     ✓ Registered (spawned per manifest)
+   2.157   Module 13: virtio-input (20728 bytes at 0xffff80013ff77000)
+   2.158     ✓ Registered (spawned per manifest)
+   2.159   Module 14: usb-host (56680 bytes at 0xffff80013ff69000)
+   2.159     ✓ Registered (spawned per manifest)
+   2.160   Module 15: ccid (17088 bytes at 0xffff80013ff64000)
+   2.160     ✓ Registered (spawned per manifest)
+   2.161   Module 16: terminal-window (115440 bytes at 0xffff80013ff47000)
+   2.162     ✓ Registered (spawned per manifest)
+   2.162   Module 17: ping (42592 bytes at 0xffff80013ff3c000)
+   2.163     ✓ Registered (spawned per manifest)
+   2.163   Module 18: sprouty (47896 bytes at 0xffff80013ff30000)
+   2.164     ✓ Registered (spawned per manifest)
+   2.164   Module 19: tree (39848 bytes at 0xffff80013ff26000)
+   2.165     ✓ Registered (spawned per manifest)
+   2.166   Module 20: worm (38576 bytes at 0xffff80013ff1c000)
+   2.166     ✓ Registered (spawned per manifest)
+   2.167   Module 21: hello-window (38384 bytes at 0xffff80013ff12000)
+   2.167     ✓ Registered (spawned per manifest)
+   2.168   Module 22: faultme (9240 bytes at 0xffff80013ff0f000)
+   2.168     ✓ Registered (spawned per manifest)
+   2.169   Module 23: regression-probe (51880 bytes at 0xffff80013ff02000)
+   2.170     ✓ Registered (spawned per manifest)
+   2.170   Module 24: regress-victim (30480 bytes at 0xffff80013fefa000)
+   2.171     ✓ Registered (spawned per manifest)
+   2.171   Module 25: audit-tail (27808 bytes at 0xffff80013fef3000)
+   2.172     ✓ Registered (spawned per manifest)
+   2.172   Module 26: shell (68776 bytes at 0xffff80013fee2000)
+   2.173     ✓ Registered (spawned per manifest)
+   2.174 ✓ 25 module(s) registered; nothing auto-started — init spawns per manifest
+   2.175 ✓ init created as PID 1: task 1 process 1 (endpoint 1, manifest at 0x1000000)
+   2.176 ✓ Task scheduler initialized
+   2.176 ✓ IPC subsystem ready
+   2.176 ✓ Capability manager ready
+   2.176 
+   2.177 Scheduler: 2 tasks, current: Some(TaskId(0))
+   2.177 [boot] +416 Mcycles since kmain
+   2.177 
+   2.177 Starting scheduler event loop...
+   2.177 
+   2.178 Initializing hardware interrupts...
+   2.179   0x9f000..0xa0000 Reserved (1 pages, uncacheable)
+   2.179   0xf0000..0x100000 Reserved (16 pages, uncacheable)
+   2.180   0xbffdc000..0xc0000000 Reserved (36 pages, uncacheable)
+   2.181   0xfeffc000..0xff000000 Reserved (4 pages, uncacheable)
+   2.181   0xfffc0000..0x100000000 Reserved (64 pages, uncacheable)
+   2.182 ✓ ACPI regions mapped into HHDM (121 pages)
+   2.250 ✓ PCI: 8 device(s) discovered
+   2.250   PCI 00:00.0 — 8086:1237 class 06:00
+   2.251   PCI 00:01.0 — 8086:7000 class 06:01
+   2.254   PCI 00:01.1 — 8086:7010 class 01:01
+   2.254     BAR4: 0xc0a0 size=16 I/O
+   2.254   PCI 00:01.3 — 8086:7113 class 06:80
+   2.255   PCI 00:02.0 — 1af4:1050 class 03:00
+   2.255     BAR0: 0xfe000000 size=8388608 MMIO
+   2.256     BAR2: 0xe0000000000 size=16384 MMIO
+   2.256     BAR4: 0xfebd4000 size=4096 MMIO
+   2.257   PCI 00:03.0 — 1af4:1000 class 02:00
+   2.257     BAR0: 0xc080 size=32 I/O
+   2.257     BAR1: 0xfebd5000 size=4096 MMIO
+   2.258     BAR4: 0xe0000004000 size=16384 MMIO
+   2.258   PCI 00:04.0 — 1af4:1001 class 01:00
+   2.259     BAR0: 0xc000 size=128 I/O
+   2.259     BAR1: 0xfebd6000 size=4096 MMIO
+   2.260     BAR4: 0xe0000008000 size=16384 MMIO
+   2.260   PCI 00:05.0 — 1b36:000d class 0c:03
+   2.261     BAR0: 0xfebd0000 size=16384 MMIO
+   2.261 
+   2.262   PIC disabled (remapped to 0xF0, masked)
+   2.262   IA32_APIC_BASE = 0xfee00900
+   2.263   APIC MMIO Mapped: phys=0xfee00000 virt=0xffff8000fee00000 (uncacheable)
+   2.263   Enabling APIC via SIVR...
+   2.264   APIC enabled: phys=0xfee00000 virt=0xffff8000fee00000 id=0
+   2.265   Per-CPU data initialized (BSP, APIC ID=0)
+   2.265   Parsing ACPI tables (RSDP @ 0xf64b0)...
+   2.266   MADT: 1 I/O APIC(s), 5 override(s), LAPIC @ 0xfee00000
+   2.266   I/O APIC MMIO Mapped: phys=0xfec00000
+   2.267   I/O APIC: id=0 phys=0xfec00000 virt=0xffff8000fec00000 pins=24
+   2.268   ✓ I/O APIC initialized
+   2.269   Device vectors 33-56 dispatch to the device IRQ handler
+   2.269   Emergency stacks: 3 x 8 KiB (NMI, double fault, machine check)
+   2.270   IRQ 1: keyboard → GSI 1 → vector 34 (dest=CPU 0)
+   2.271   IRQ 3: COM2 → GSI 3 → vector 36 (dest=CPU 0)
+   2.271   IRQ 4: COM1/serial → GSI 4 → vector 37 (dest=CPU 0)
+   2.272   IRQ 12: PS/2 mouse → GSI 12 → vector 45 (dest=CPU 0)
+   2.273   IRQ 14: primary IDE → GSI 14 → vector 47 (dest=CPU 0)
+   2.274   IRQ 15: secondary IDE → GSI 15 → vector 48 (dest=CPU 0)
+   2.275   ✓ Device IRQs routed via I/O APIC
+   2.275   Calibrating APIC timer against the PIT (~10 ms window)...
+   2.286   APIC timer: 100Hz (bus=62MHz, count=625016, div=16, window=11941 PIT clocks)
+   2.287   ✓ Interrupts enabled (APIC timer + device IRQs)
+   2.287 ✓ APIC-driven scheduling active
+   2.288 PAT (BSP) = 0x0000010500070106; APs inherit it
+   2.288 Starting application processors...
+   2.289   Single-CPU system (BSP only)
+   2.296 [init] CambiOS init starting
+   2.297 [init] manifest parsed; supervising boot wave
+   2.297 [init] spawning policy-service
+   2.299   [Spawn] policy service identified; enforcement starts at its registration
+   2.299   [Spawn] 'policy-service' → task 2 process 2 (parent=task 1, cpu 0)
+   2.300   [Policy] policy service listening on endpoint 22; enforcement enabled
+   2.301 [POLICY] ready on endpoint 22; 22 syscall profiles from the manifest
+   2.302 [init]   policy-service ready after 0 ticks
+   2.302 [init] spawning key-store-service
+   2.304   [Spawn] 'key-store-service' → task 3 process 3 (parent=task 1, cpu 0)
+   2.305 [KS] vault initialized (no operator key; caller entries only)
+   2.305 [KS] ready on endpoint 17
+   2.306 [init]   key-store-service ready after 0 ticks
+   2.306 [init] spawning fs-service
+   2.307   [Spawn] 'fs-service' → task 4 process 4 (parent=task 1, cpu 0)
+   2.308 [FS] ready on endpoint 16
+   2.308 [FS] seeded demo objects
+   2.308 [init]   fs-service ready after 0 ticks
+   2.309 [init] spawning virtio-blk
+   2.310   [Spawn] 'virtio-blk' → task 5 process 5 (parent=task 1, cpu 0)
+   2.323 [BLK] capacity (sectors): 0x0000000000020000
+   2.323 [BLK] capacity (4 KiB blocks): 0x0000000000004000
+   2.324 [BLK] self-test: read LBA 0 ... OK
+   2.325 [BLK] LBA 0 head bytes: 00000000000000000000000000000000
+   2.333 [BLK] self-test: flush OK
+   2.334 [BLK] ready on endpoint 24 (virtio-blk)
+   2.335 [BLK] ready on endpoint 26 (virtio-blk / kernel)
+   2.335 [init]   virtio-blk ready after 2 ticks
+   2.335 [init] spawning fde-mount
+   2.337   [Spawn] 'fde-mount' → task 6 process 6 (parent=task 1, cpu 0)
+   2.337 [init]   fde-mount ready after 1 ticks
+   2.337 [init] spawning virtio-net
+   2.339   [Spawn] 'virtio-net' → task 7 process 7 (parent=task 1, cpu 0)
+   2.339 [FDE-MOUNT] starting on endpoint 32
+   2.340 [FDE-MOUNT] no PIV backend (degraded mode); skipping FDE unlock
+   2.341   [Exit] pid=6 task=6 code=0 (reclaimed 64 cap(s), 0 chan(s), 0 cluster(s), heap+vma+pt)
+   2.343 [NET] ready on endpoint 20 (virtio-net)
+   2.343 [init]   virtio-net ready after 0 ticks
+   2.343 [init] spawning udp-stack
+   2.344   [Spawn] 'udp-stack' → task 8 process 6 (parent=task 1, cpu 0)
+   2.345 [UDP] ERROR: ARP resolution failed for gateway
+   2.345 [UDP] ready on endpoint 21
+   2.346 [init]   udp-stack ready after 0 ticks
+   2.347 [init] spawning scanout-virtio-gpu
+   2.348   [Spawn] 'scanout-virtio-gpu' → task 9 process 8 (parent=task 1, cpu 0)
+   2.348 [SCANOUT-VGPU] starting (Phase Scanout-4.b)
+   2.349 [SCANOUT-VGPU] found device index=4
+   2.349 [SCANOUT-VGPU] mapping BAR 2
+   2.350 [SCANOUT-VGPU] scanout 0: 1280x800
+   2.351 [SCANOUT-VGPU] registered endpoint 27
+   2.351 [init]   scanout-virtio-gpu ready after 0 ticks
+   2.352 [init] spawning compositor
+   2.353   [Spawn] 'compositor' → task 10 process 9 (parent=task 1, cpu 0)
+   2.354 [COMPOSITOR] Phase Scanout-2 (ADR-014)
+   2.354 [COMPOSITOR] registered endpoint 28
+   2.355 [COMPOSITOR] registered endpoint 30 (input)
+   2.355 [COMPOSITOR] sent RegisterCompositor
+   2.356 [SCANOUT-VGPU] backing pages=1000
+   2.357 [COMPOSITOR] received WelcomeCompositor
+   2.358 [COMPOSITOR] paired with scanout-driver; headless until a display connects
+   2.359   [ClusterCreate] pid=9 policy=RenderingLimb members=2 → id=0x0
+   2.359 [COMPOSITOR] rendering-limb cluster created
+   2.360 [SCANOUT-VGPU] virtio-gpu resource bound to scanout 0
+   2.360   [ClusterJoin] pid=9 cluster=0x0 role=Compositor
+   2.362   [ChannelCreate] pid=8 id=0 pages=1000 role=Consumer → vaddr=0x103f7000
+   2.363 [SCANOUT-VGPU] scanout channel id=0x0000000000000000
+   2.363 [SCANOUT-VGPU] DisplayConnected sent
+   2.364   [ClusterJoin] pid=8 cluster=0x0 role=Scanout
+   2.364 [SCANOUT-VGPU] joined rendering-limb cluster
+   2.365 [init]   compositor ready after 1 ticks
+   2.365 [init] spawning virtio-input
+   2.366   [Spawn] 'virtio-input' → task 11 process 10 (parent=task 1, cpu 0)
+   2.367   [ChannelAttach] pid=9 channel=0 → vaddr=0x10000000
+   2.367 [COMPOSITOR] display connected: 1280x800; scanout bound
+   2.368 [VIRTIO-INPUT] starting (ADR-012 Input-1)
+   2.369 [VIRTIO-INPUT] no supported devices; entering idle
+   2.369 [init]   virtio-input ready after 1 ticks
+   2.370 [init] spawning terminal-window
+   2.371   [Spawn] 'terminal-window' → task 12 process 11 (parent=task 1, cpu 0)
+   2.371 [terminal-window] starting
+   2.372   [ChannelCreate] pid=9 id=1 pages=768 role=Consumer → vaddr=0x103e8000
+   2.372 [COMPOSITOR] window created
+   2.374   [ChannelAttach] pid=11 channel=1 → vaddr=0x10000000
+   2.374 [terminal-window] terminal layer open
+   2.375 [COMPOSITOR] composited client frame
+   2.377 [init]   terminal-window ready after 1 ticks
+   2.377 [init] spawning usb-host
+   2.378   [Spawn] 'usb-host' → task 13 process 12 (parent=task 1, cpu 0)
+   2.379 [USB-HOST] xhci detected
+   2.379 [USB-HOST]   MMIO paddr = 0x00000000febd0000
+   2.380 [USB-HOST]   MMIO size  = 0x0000000000004000
+   2.381 [USB-HOST]   MMIO vaddr = 0x0000000010000000
+   2.381 [USB-HOST]   HCIVERSION = 256
+   2.381 [USB-HOST]   CapLength  = 64
+   2.381 [USB-HOST]   MaxSlots   = 64
+   2.381 [USB-HOST]   MaxIntrs   = 16
+   2.382 [USB-HOST]   MaxPorts   = 8
+   2.382 [USB-HOST]   MaxScrPads = 0
+   2.383 [USB-HOST]   AC64       = 1
+   2.383 [USB-HOST]   DBOFF      = 0x0000000000002000
+   2.384 [USB-HOST]   RTSOFF     = 0x0000000000001000
+   2.384 [USB-HOST] BIOS handoff: no legacy-support capability
+   2.386 [USB-HOST] controller bring-up OK
+   2.386 [USB-HOST]   scratchpad pages = 0
+   2.387 [USB-HOST]   DCBAA paddr      = 0x000000000b9bc000
+   2.387 [USB-HOST]   command ring     = 0x000000000b9bd000
+   2.388 [USB-HOST]   event ring       = 0x000000000b9be000
+   2.388 [USB-HOST]   ERST paddr       = 0x000000000b9bf000
+   2.389 [USB-HOST]   USBSTS post-RUN  = 0x0000000000000000
+   2.390 [USB-HOST] settling ports (connect debounce)
+   2.390 [COMPOSITOR] composited client frame
+   2.586 [USB-HOST] port enumeration:
+   2.586 [USB-HOST]   port 1
+   2.587 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.587 [USB-HOST]   port 2
+   2.587 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.588 [USB-HOST]   port 3
+   2.588 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.588 [USB-HOST]   port 4
+   2.589 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.589 [USB-HOST]   port 5
+   2.590 [USB-HOST]     PORTSC = 0x00000000000206e1
+   2.590 [USB-HOST]     CCS=1 PED=0
+   2.590 [USB-HOST]     PP=1
+   2.591 [USB-HOST]     PR=0
+   2.591 [USB-HOST]     speed=1
+   2.592 [USB-HOST]   port 6
+   2.592 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.592 [USB-HOST]   port 7
+   2.593 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.593 [USB-HOST]   port 8
+   2.593 [USB-HOST]     PORTSC = 0x00000000000202a0
+   2.595 [USB-HOST] NoOp Command...
+   2.595 [USB-HOST]   NoOp OK
+   2.595 [USB-HOST] -- device on port 5
+   2.595 [USB-HOST] resetting port 5
+   2.595 [USB-HOST]   reset OK; PED=1
+   2.597 [USB-HOST]   port speed = 1
+   2.597 [USB-HOST] Enable Slot Command...
+   2.597 [USB-HOST]   Enable Slot OK; slot_id = 1
+   2.597 [USB-HOST] Address Device Command...
+   2.598 [USB-HOST]   Address Device OK; slot state = 2
+   2.598 [USB-HOST] GET_DESCRIPTOR(Device)...
+   2.598 [USB-HOST]   bLength = 18
+   2.599 [USB-HOST]   bDescriptorType = 1
+   2.600 [USB-HOST]   bcdUSB = 0x0000000000000110
+   2.600 [USB-HOST]   bDeviceClass = 0
+   2.600 [USB-HOST]   bDeviceSubClass = 0
+   2.601 [USB-HOST]   bDeviceProtocol = 0
+   2.601 [USB-HOST]   bMaxPacketSize0 = 64
+   2.601 [USB-HOST]   idVendor = 0x00000000000008e6
+   2.603 [USB-HOST]   idProduct = 0x0000000000004433
+   2.603 [USB-HOST]   bcdDevice = 0x0000000000000000
+   2.603 [USB-HOST]   bNumConfigurations = 1
+   2.603 [USB-HOST] Evaluate Context: EP0 MPS 8
+   2.604 [USB-HOST]                  -> 64
+   2.604 [USB-HOST]   Evaluate Context OK
+   2.605 [USB-HOST] GET_DESCRIPTOR(Configuration)...
+   2.605 [USB-HOST]   wTotalLength = 93
+   2.605 [USB-HOST]   CCID interface found:
+   2.607 [USB-HOST]     bConfigurationValue = 1
+   2.607 [USB-HOST]     bInterfaceNumber = 0
+   2.607 [USB-HOST]     bulk IN  addr = 0x0000000000000082
+   2.608 [USB-HOST]              MPS  = 64
+   2.608 [USB-HOST]     bulk OUT addr = 0x0000000000000003
+   2.608 [USB-HOST]              MPS  = 64
+   2.609 [USB-HOST] SET_CONFIGURATION; bConfigurationValue = 1
+   2.609 [USB-HOST]   SET_CONFIGURATION OK
+   2.611 [USB-HOST] Configure Endpoint Command...
+   2.611 [USB-HOST]   Configure Endpoint OK; slot state = 3
+   2.611 [USB-HOST]   bulk IN  DCI=5
+   2.612 [USB-HOST]   bulk OUT DCI=6
+   2.612 [USB-HOST] ready on endpoint 31
+   2.612 [init]   usb-host ready after 23 ticks
+   2.613 [init] spawning ccid
+   2.613   [Spawn] 'ccid' → task 14 process 13 (parent=task 1, cpu 0)
+   2.613 [CCID] ready on endpoint 33
+   2.615 [CCID] PC_to_RDR_GetSlotStatus (slot=1, seq=0)
+   2.615 [init]   ccid ready after 0 ticks
+   2.615 [init] spawning audit-tail
+   2.621   [Spawn] 'audit-tail' → task 15 process 14 (parent=task 1, cpu 0)
+   2.622 [CCID]   bulk OUT bytes written = 10
+   2.622 [AUDIT-TAIL] starting
+   2.622 [CCID]   bulk IN bytes read = 10
+   2.623 [CCID]   bSlot = 1
+   2.623 [CCID]   bSeq = 0
+   2.623 [CCID]   bStatus = 0x42
+   2.623 [CCID]     ICC presence = absent
+   2.624 [CCID]     command status = failed
+   2.624 [CCID]   bError = 5
+   2.624 [CCID]   bClockStatus = 0
+   2.626 [init]   audit-tail ready after 1 ticks
+   2.626 [init] spawning shell
+   2.626   [Spawn] 'shell' → task 16 process 15 (parent=task 1, cpu 0)
+   2.627   [AuditAttach] pid=14 → vaddr=0x10000000 (16 pages)
+   2.627 [AUDIT-TAIL] attached, capacity=1023
+   2.628 [AUDIT-TAIL] cap.granted pid=1 as z6Mk...SJ3c
+   2.629 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.631 [AUDIT-TAIL] proc.created pid=2 as z6Mk...dBho
+   2.631 [AUDIT-TAIL] cap.granted pid=2 as z6Mk...dBho
+   2.632 [AUDIT-TAIL] ipc.send pid=2 as z6Mk...dBho
+   2.633 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.633 [AUDIT-TAIL] proc.created pid=3 as z6Mk...Mzbo
+   2.635 [AUDIT-TAIL] cap.granted pid=3 as z6Mk...Mzbo
+   2.636 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.637 [AUDIT-TAIL] proc.created pid=4 as z6Mk...krYW
+   2.637 [AUDIT-TAIL] cap.granted pid=4 as z6Mk...krYW
+   2.639 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.640 [AUDIT-TAIL] proc.created pid=5 as z6Mk...MzrL
+   2.640 [AUDIT-TAIL] cap.granted pid=5 as z6Mk...MzrL
+   2.641 [AUDIT-TAIL] cap.granted pid=5 as z6Mk...MzrL
+   2.643 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.643 [AUDIT-TAIL] proc.created pid=6 as z6Mk...ChoP
+   2.644 [AUDIT-TAIL] cap.granted pid=6 as z6Mk...ChoP
+   2.645 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.647 [AUDIT-TAIL] proc.created pid=7 as z6Mk...57qp
+   2.647 [AUDIT-TAIL] proc.terminated pid=6 as z6Mk...ChoP
+   2.648 [AUDIT-TAIL] cap.granted pid=7 as z6Mk...57qp
+   2.649 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.650 [AUDIT-TAIL] proc.created pid=4294967302 as z6Mk...PWPa
+   2.652 [AUDIT-TAIL] cap.granted pid=4294967302 as z6Mk...PWPa
+   2.652 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.653 [AUDIT-TAIL] proc.created pid=8 as z6Mk...cD3b
+   2.655 [AUDIT-TAIL] cap.granted pid=8 as z6Mk...cD3b
+   2.655 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.656 [AUDIT-TAIL] proc.created pid=9 as z6Mk...TJve
+   2.657 [AUDIT-TAIL] cap.granted pid=9 as z6Mk...TJve
+   2.659 [AUDIT-TAIL] cap.granted pid=9 as z6Mk...TJve
+   2.660 [AUDIT-TAIL] cluster.created pid=9 as z6Mk...TJve
+   2.660 [AUDIT-TAIL] chan.created pid=8 as z6Mk...cD3b
+   2.661 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.663 [AUDIT-TAIL] proc.created pid=10 as z6Mk...Knjr
+   2.663 [AUDIT-TAIL] chan.attached pid=9 as z6Mk...TJve
+   2.664 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.665 [AUDIT-TAIL] proc.created pid=11 as z6Mk...C9nN
+   2.667 [AUDIT-TAIL] cap.granted pid=11 as z6Mk...C9nN
+   2.667 [AUDIT-TAIL] chan.created pid=9 as z6Mk...TJve
+   2.668 [AUDIT-TAIL] ui.input_focus_change pid=9 as z6Mk...TJve
+   2.669 [AUDIT-TAIL] chan.attached pid=11 as z6Mk...C9nN
+   2.671 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.671 [AUDIT-TAIL] proc.created pid=12 as z6Mk...BPfD
+   2.672 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.673 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.675 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.675 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.676 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.677 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.679 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.679 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.680 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.682 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.683 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.683 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.684 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.686 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.686 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.688 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.688 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.689 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.689 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.691 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.693 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.693 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.694 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.695 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.695 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.697 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.698 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.699 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.699 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.701 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.702 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.702 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.703 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.705 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.706 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.707 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.707 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.708 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.709 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.710 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.711 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.712 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.713 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.714 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.715 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.716 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.717 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.718 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.719 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.720 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.721 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.721 [init]   shell ready after 10 ticks
+   2.724 [init] ready ticks: policy-service=0 key-store-service=0 fs-service=0 virtio-blk=2 fde-mount=1 virtio-net=0 udp-stack=0 scanout-virtio-gpu=0 compositor=1 virtio-input=1 terminal-window=1 usb-host=23 ccid=0 audit-tail=1 shell=10
+   2.725 [init] boot wave settled: 15 ready, 0 spawn-failed, 0 dep-failed, 6 on-demand; 42 ticks since init started
+   2.726 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.727 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.728 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.729 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.730 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.731 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.732 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.733 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.734 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.735 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.736 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.737 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.738 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.739 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.740 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.741 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.742 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.743 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.744 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.745 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.746 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.747 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.748 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.749 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.750 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.751 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.752 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.753 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.754 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.755 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.756 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.757 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.757 [Shell] ready on endpoint 18
+   2.758 
+   2.758 CambiOS Shell v0.1
+   2.758 Type 'help' for available commands.
+   2.760 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.760 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.761 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.762 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.764 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.764 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.765 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.766 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.767 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.767 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.768 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.769 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.771 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.772 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.773 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.774 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.775 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.776 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.776 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.777 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.778 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.779 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.781 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.782 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.783 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.785 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.785 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.787 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.787 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.788 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.788 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.790 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.791 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.792 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.792 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.794 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.795 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.796 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.796 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.798 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.799 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.800 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.800 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.802 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.803 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.803 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.804 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.806 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.807 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.808 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.808 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.810 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.810 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.812 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.812 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.814 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.814 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.815 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.816 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.816 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.818 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.819 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.820 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.821 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.822 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.824 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.824 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.824 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.825 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.827 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.827 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.829 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.830 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.830 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.831 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.833 [AUDIT-TAIL] ipc.send pid=7 as z6Mk...57qp
+   2.833 [AUDIT-TAIL] cap.granted pid=12 as z6Mk...BPfD
+   2.834 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.835 [AUDIT-TAIL] proc.created pid=13 as z6Mk...4ccz
+   2.836 [AUDIT-TAIL] cap.granted pid=13 as z6Mk...4ccz
+   2.837 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.838 [AUDIT-TAIL] proc.created pid=14 as z6Mk...ePdm
+   2.839 [AUDIT-TAIL] loader.binary_loaded pid=0
+   2.840 [AUDIT-TAIL] proc.created pid=15 as z6Mk...Eyia
+   2.842 [AUDIT-TAIL] cap.granted pid=15 as z6Mk...Eyia
+  22.289 cambios@z6Mk...Eyia:23:06> [sched] reschedule kicks: sent 0, handled 0, switched 0; tasks/cpu [17]; current [65534]; runnable [65534]; tick 2000; reaper (passes, last pass tick, pending, high-water)/cpu [(2, 5, 1, 1)]; policy queries submitted 251 answered 251 expired 0 retried 0; boot stamps fbcon +187 loop +416 aps +0 Mcycles

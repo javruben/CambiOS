@@ -1,4 +1,4 @@
-# KVM boot logs for javruben/CambiOS#1
+# KVM boot logs for javruben/CambiOS#1 and coherentforge/CambiOS#82
 
 These are the 11 KVM boots reported on 2026-12-02 (comments 7352337863 and 7352790786), plus runs A and B on upstream main 248d7a9 from 2026-12-05, which Jason asked for in comment 7444349208.
 
@@ -30,3 +30,20 @@ These are the 11 KVM boots reported on 2026-12-02 (comments 7352337863 and 73527
 | 2026-12-05/B-smp1 | upstream main 248d7a9 | b346aed15c46 | 1 / host | QEMU exit at 5.2 s, no fault line |
 
 Every disk image was the blank 64 MiB from `make disk-img` (sha256 3b6a07d0d404).
+
+## 2026-12-22: upstream main 211f9e3, carrying #85 (coherentforge/CambiOS#82)
+
+Runs A and B as asked in javruben/CambiOS#1 (comment 7724006776), five boots each, on the same host. Host kernel is now Linux 7.2.10 (CachyOS), and QEMU is 11.2.0 (Arch packages). Network: `-netdev user,id=net0 -device virtio-net-pci,netdev=net0` in place of `-nic user,model=virtio-net-pci`. Everything else is as above (`-m 4G`, same disk, xHCI and display devices). Run C was not run: neither A nor B faulted. `2026-12-22/run.log` is the run's own log.
+
+| Dir | Tree | ISO sha256 (12) | -smp / -cpu | APIC timer line | Boot wave settled | First fault |
+|---|---|---|---|---|---|---|
+| 2026-12-22/A1-smp2 | upstream main 211f9e3 | 870754e03bc7 | 2 / host | bus=62MHz, window=11938 | 15 ready, 0 spawn-failed, 0 dep-failed at 2.7 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/A2-smp2 | upstream main 211f9e3 | 870754e03bc7 | 2 / host | bus=62MHz, window=11936 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.8 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/A3-smp2 | upstream main 211f9e3 | 870754e03bc7 | 2 / host | bus=62MHz, window=11934 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.0 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/A4-smp2 | upstream main 211f9e3 | 870754e03bc7 | 2 / host | bus=62MHz, window=11940 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.2 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/A5-smp2 | upstream main 211f9e3 | 870754e03bc7 | 2 / host | bus=62MHz, window=11934 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.2 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/B1-smp1 | upstream main 211f9e3 | 870754e03bc7 | 1 / host | bus=62MHz, window=11938 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.3 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/B2-smp1 | upstream main 211f9e3 | 870754e03bc7 | 1 / host | bus=62MHz, window=11937 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.0 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/B3-smp1 | upstream main 211f9e3 | 870754e03bc7 | 1 / host | bus=62MHz, window=11932 | 15 ready, 0 spawn-failed, 0 dep-failed at 3.7 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/B4-smp1 | upstream main 211f9e3 | 870754e03bc7 | 1 / host | bus=62MHz, window=11941 | 15 ready, 0 spawn-failed, 0 dep-failed at 2.7 s | none (no `EXCEPTION:` line in 120 s) |
+| 2026-12-22/B5-smp1 | upstream main 211f9e3 | 870754e03bc7 | 1 / host | bus=62MHz, window=11939 | 15 ready, 0 spawn-failed, 0 dep-failed at 2.6 s | none (no `EXCEPTION:` line in 120 s) |
